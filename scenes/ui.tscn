@@ -1,0 +1,419 @@
+[gd_scene load_steps=35 format=3 uid="uid://s37tvaihw5w0"]
+
+[ext_resource type="Script" uid="uid://cvfp8fl48dpu4" path="res://scripts/ui.gd" id="1_x4jx1"]
+[ext_resource type="Texture2D" uid="uid://bx17ryh6b51vs" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Miscellaneous - UI Hearts.png" id="2_yev5y"]
+[ext_resource type="Texture2D" uid="uid://cfvenv655pr8q" path="res://assets/Bomba.png" id="3_yev5y"]
+[ext_resource type="Texture2D" uid="uid://dwy50lpih5wws" path="res://assets/Penny.webp" id="4_gdt2y"]
+[ext_resource type="Texture2D" uid="uid://0jusprgmd2t5" path="res://assets/white bg.jpg" id="5_ktti3"]
+[ext_resource type="Texture2D" uid="uid://d4aaynnfdhhlj" path="res://assets/gamemenu.png" id="6_cgfq5"]
+[ext_resource type="Texture2D" uid="uid://c5evycsx8vqym" path="res://assets/menuoverlay.png" id="7_7dvkv"]
+[ext_resource type="Texture2D" uid="uid://dvmnn3j7arean" path="res://assets/fly.png" id="8_7dvkv"]
+[ext_resource type="Texture2D" uid="uid://db1xbcb4ptfmp" path="res://assets/menushadow.png" id="8_vdcm2"]
+[ext_resource type="Texture2D" uid="uid://dops1yk7jm38e" path="res://assets/titlemenu.png" id="9_cgfq5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p7vwb"]
+atlas = ExtResource("2_yev5y")
+region = Rect2(1, 1, 15, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gdt2y"]
+atlas = ExtResource("2_yev5y")
+region = Rect2(17, 1, 15, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x4jx1"]
+atlas = ExtResource("2_yev5y")
+region = Rect2(33, 1, 15, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yev5y"]
+atlas = ExtResource("2_yev5y")
+region = Rect2(1, 17, 15, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8dubc"]
+atlas = ExtResource("2_yev5y")
+region = Rect2(17, 17, 15, 14)
+
+[sub_resource type="Animation" id="Animation_7dvkv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("start_panel/shadow:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(576, 324)]
+}
+
+[sub_resource type="Animation" id="Animation_cgfq5"]
+resource_name = "start"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("start_panel/shadow:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.329877, 1),
+"update": 0,
+"values": [Vector2(200, 600), Vector2(576, 324)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vdcm2"]
+_data = {
+&"RESET": SubResource("Animation_7dvkv"),
+&"start": SubResource("Animation_cgfq5")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wm3ai"]
+atlas = ExtResource("2_yev5y")
+region = Rect2(1, 1, 15, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ktti3"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(20, 18, 60, 63)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7dvkv"]
+atlas = ExtResource("9_cgfq5")
+region = Rect2(0, 0, 480, 272)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3x5jj"]
+atlas = ExtResource("8_7dvkv")
+region = Rect2(96, 0, 96, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_75ls7"]
+atlas = ExtResource("8_7dvkv")
+region = Rect2(96, 80, 96, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gwsl1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3x5jj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_75ls7")
+}],
+"loop": true,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_awarj"]
+atlas = ExtResource("8_7dvkv")
+region = Rect2(0, 0, 96, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uuj1x"]
+atlas = ExtResource("8_7dvkv")
+region = Rect2(0, 80, 96, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3x5jj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_awarj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uuj1x")
+}],
+"loop": true,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vdcm2"]
+atlas = ExtResource("9_cgfq5")
+region = Rect2(8, 377, 150, 163)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qsv74"]
+atlas = ExtResource("9_cgfq5")
+region = Rect2(168, 377, 150, 163)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h1mc3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vdcm2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qsv74")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6rmj2"]
+atlas = ExtResource("5_ktti3")
+region = Rect2(6, 1, 827, 489)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vsj0x"]
+atlas = ExtResource("6_cgfq5")
+region = Rect2(0, 0, 480, 270)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qsv74"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h1mc3"]
+atlas = ExtResource("6_cgfq5")
+region = Rect2(37, 297, 105, 32)
+
+[node name="UI" type="CanvasLayer" node_paths=PackedStringArray("heart_1", "heart_2", "heart_3")]
+process_mode = 3
+script = ExtResource("1_x4jx1")
+heart_1 = NodePath("Control/heart/heart1")
+heart_2 = NodePath("Control/heart/heart2")
+heart_3 = NodePath("Control/heart/heart3")
+full_heart = SubResource("AtlasTexture_p7vwb")
+half_heart = SubResource("AtlasTexture_gdt2y")
+hollow_heart = SubResource("AtlasTexture_x4jx1")
+full_soul_heart = SubResource("AtlasTexture_yev5y")
+half_soul_heart = SubResource("AtlasTexture_8dubc")
+
+[node name="Control" type="Control" parent="."]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Control"]
+libraries = {
+&"": SubResource("AnimationLibrary_vdcm2")
+}
+
+[node name="heart" type="NinePatchRect" parent="Control"]
+visible = false
+layout_mode = 0
+offset_left = 13.0
+offset_top = 12.0
+offset_right = 53.0
+offset_bottom = 52.0
+scale = Vector2(1.51697, 1.42643)
+metadata/_edit_group_ = true
+
+[node name="heart1" type="TextureRect" parent="Control/heart"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = SubResource("AtlasTexture_wm3ai")
+
+[node name="heart2" type="TextureRect" parent="Control/heart"]
+layout_mode = 0
+offset_left = 37.0
+offset_right = 77.0
+offset_bottom = 40.0
+texture = SubResource("AtlasTexture_wm3ai")
+
+[node name="heart3" type="TextureRect" parent="Control/heart"]
+layout_mode = 0
+offset_left = 74.0
+offset_right = 114.0
+offset_bottom = 40.0
+texture = SubResource("AtlasTexture_wm3ai")
+
+[node name="soul_heart1" type="TextureRect" parent="Control/heart"]
+layout_mode = 0
+offset_left = 111.0
+offset_right = 151.0
+offset_bottom = 40.0
+
+[node name="soul_heart2" type="TextureRect" parent="Control/heart"]
+layout_mode = 0
+offset_left = 148.0
+offset_right = 188.0
+offset_bottom = 40.0
+
+[node name="soul_heart3" type="TextureRect" parent="Control/heart"]
+layout_mode = 0
+offset_left = 185.0
+offset_right = 225.0
+offset_bottom = 40.0
+
+[node name="soul_heart4" type="TextureRect" parent="Control/heart"]
+layout_mode = 0
+offset_top = 35.0
+offset_right = 40.0
+offset_bottom = 75.0
+
+[node name="soul_heart5" type="TextureRect" parent="Control/heart"]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 35.0
+offset_right = 77.0
+offset_bottom = 75.0
+
+[node name="items" type="NinePatchRect" parent="Control"]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+metadata/_edit_group_ = true
+
+[node name="bombs" type="TextureRect" parent="Control/items"]
+modulate = Color(0.497474, 0.497474, 0.497474, 1)
+layout_mode = 0
+offset_left = 14.0
+offset_top = 142.0
+offset_right = 74.0
+offset_bottom = 205.0
+texture = SubResource("AtlasTexture_ktti3")
+
+[node name="coins" type="TextureRect" parent="Control/items"]
+modulate = Color(0.498039, 0.498039, 0.498039, 1)
+layout_mode = 0
+offset_left = 21.0
+offset_top = 233.0
+offset_right = 78.0
+offset_bottom = 269.0
+texture = ExtResource("4_gdt2y")
+
+[node name="bomb_num" type="Label" parent="Control/items"]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 164.0
+offset_right = 129.0
+offset_bottom = 187.0
+text = "1"
+
+[node name="coin_num" type="Label" parent="Control/items"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 238.0
+offset_right = 130.0
+offset_bottom = 261.0
+text = "0"
+
+[node name="start_panel" type="Panel" parent="Control"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="TextureRect" type="TextureRect" parent="Control/start_panel"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = SubResource("AtlasTexture_7dvkv")
+
+[node name="Label" type="Label" parent="Control/start_panel"]
+layout_mode = 0
+offset_left = 122.0
+offset_top = 49.0
+offset_right = 1204.0
+offset_bottom = 186.0
+scale = Vector2(0.880117, 1.22807)
+theme_override_colors/font_color = Color(0.592452, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 10
+theme_override_constants/shadow_offset_y = 7
+theme_override_constants/shadow_outline_size = 20
+theme_override_font_sizes/font_size = 100
+text = "Beneath the Dungeon "
+
+[node name="overlay" type="TextureRect" parent="Control/start_panel"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("7_7dvkv")
+
+[node name="shadow" type="Sprite2D" parent="Control/start_panel"]
+position = Vector2(576, 324)
+scale = Vector2(4.5, 4.32)
+texture = ExtResource("8_vdcm2")
+
+[node name="fly_shadow" type="AnimatedSprite2D" parent="Control/start_panel"]
+position = Vector2(135, 250)
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_gwsl1")
+frame_progress = 0.220826
+
+[node name="fly" type="AnimatedSprite2D" parent="Control/start_panel"]
+position = Vector2(108, 246)
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_3x5jj")
+frame = 1
+frame_progress = 0.307673
+
+[node name="start_button" type="Button" parent="Control/start_panel"]
+process_mode = 3
+layout_mode = 0
+offset_left = 446.0
+offset_top = 140.0
+offset_right = 753.0
+offset_bottom = 504.0
+rotation = 0.0977783
+flat = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Control/start_panel/start_button"]
+position = Vector2(139.518, 203.351)
+rotation = -0.0977782
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_h1mc3")
+frame_progress = 0.475381
+
+[node name="fly_shadow2" type="AnimatedSprite2D" parent="Control/start_panel"]
+position = Vector2(1062, 575)
+rotation = 0.715115
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_gwsl1")
+frame_progress = 0.453304
+
+[node name="fly2" type="AnimatedSprite2D" parent="Control/start_panel"]
+position = Vector2(1035, 571)
+rotation = 0.715115
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_3x5jj")
+frame = 1
+frame_progress = 0.307673
+
+[node name="end_panel" type="Panel" parent="Control"]
+visible = false
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="TextureRect2" type="TextureRect" parent="Control/end_panel"]
+modulate = Color(0.889594, 0.763295, 0.744877, 1)
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = SubResource("AtlasTexture_6rmj2")
+
+[node name="TextureRect" type="TextureRect" parent="Control/end_panel"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = SubResource("AtlasTexture_vsj0x")
+
+[node name="overlay" type="TextureRect" parent="Control/end_panel"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("7_7dvkv")
+
+[node name="shadow" type="Sprite2D" parent="Control/end_panel"]
+position = Vector2(576, 324)
+scale = Vector2(4.5, 4.32)
+texture = ExtResource("8_vdcm2")
+
+[node name="end_button" type="Button" parent="Control/end_panel"]
+layout_mode = 0
+offset_left = 409.0
+offset_top = 124.0
+offset_right = 540.0
+offset_bottom = 164.0
+scale = Vector2(2.40688, 2.09912)
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_qsv74")
+flat = true
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="Control/end_panel/end_button"]
+layout_mode = 0
+offset_left = 0.83095
+offset_top = -6.66945
+offset_right = 131.831
+offset_bottom = 33.3306
+rotation = 0.0805862
+texture = SubResource("AtlasTexture_h1mc3")

@@ -1,0 +1,86 @@
+[gd_scene load_steps=13 format=3 uid="uid://dcnrtiw28oeu"]
+
+[ext_resource type="Texture2D" uid="uid://b2l0yqvbjh41h" path="res://assets/PC _ Computer - The Binding of Isaac - Enemies - Black Fly _ Attack Fly _ Eternal Fly.png" id="1_no1xf"]
+[ext_resource type="Script" uid="uid://depxylh5av0yp" path="res://scripts/normal_fly.gd" id="1_qwkdk"]
+[ext_resource type="Texture2D" uid="uid://dej2vo84jf13u" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Miscellaneous - Item Glow Effects.png" id="2_n7tvq"]
+[ext_resource type="AudioStream" uid="uid://bg5x4g6kq0gfs" path="res://sounds/insect_swarm_loop.mp3" id="5_bm841"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l68dx"]
+atlas = ExtResource("2_n7tvq")
+region = Rect2(138, 4, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n7tvq"]
+atlas = ExtResource("1_no1xf")
+region = Rect2(4, 4, 18, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cjhd7"]
+atlas = ExtResource("1_no1xf")
+region = Rect2(27, 4, 18, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mby8j"]
+atlas = ExtResource("1_no1xf")
+region = Rect2(50, 4, 18, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gop18"]
+atlas = ExtResource("1_no1xf")
+region = Rect2(73, 4, 18, 18)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l68dx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n7tvq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cjhd7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mby8j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gop18")
+}],
+"loop": true,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_n7tvq"]
+radius = 19.105
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gop18"]
+radius = 9.0
+
+[node name="normal_fly" type="CharacterBody2D"]
+z_index = 2
+texture_filter = 1
+collision_layer = 8
+collision_mask = 8
+script = ExtResource("1_qwkdk")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.470588)
+position = Vector2(0, 46)
+scale = Vector2(1, 0.5)
+texture = SubResource("AtlasTexture_l68dx")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(2.47, 2.47)
+sprite_frames = SubResource("SpriteFrames_l68dx")
+autoplay = "default"
+frame_progress = 0.89392
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_n7tvq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_gop18")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_bm841")
+parameters/looping = true
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="finished" from="AudioStreamPlayer" to="." method="_on_audio_stream_player_finished"]

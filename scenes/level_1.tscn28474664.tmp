@@ -1,0 +1,2846 @@
+[gd_scene load_steps=174 format=3 uid="uid://jxvfr1xls4an"]
+
+[ext_resource type="Script" uid="uid://d2l5c7kg37yve" path="res://scripts/level_1.gd" id="1_0bysi"]
+[ext_resource type="Script" uid="uid://lxqfcccd6tai" path="res://scripts/map_1.gd" id="1_2os1m"]
+[ext_resource type="Texture2D" uid="uid://b0qkyrh25e6eg" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Rooms - Basement.png" id="1_5xbjy"]
+[ext_resource type="Script" uid="uid://bkprwsjoblnpn" path="res://scripts/player.gd" id="1_rus8k"]
+[ext_resource type="PackedScene" uid="uid://bk3bwlqa1n7rh" path="res://scenes/door/normal_door.tscn" id="2_4nkto"]
+[ext_resource type="PackedScene" uid="uid://dgpj4px85581u" path="res://scenes/miscellaneous/tear.tscn" id="2_5xbjy"]
+[ext_resource type="Texture2D" uid="uid://c47sxqadhdcey" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Playable Characters - Isaac.png" id="3_4nkto"]
+[ext_resource type="Texture2D" uid="uid://o1ynd5h8nc57" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Rooms - Room Shading.png" id="4_pa8r4"]
+[ext_resource type="Texture2D" uid="uid://b0lj30qnkdegq" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Miscellaneous - Room Overlays.png" id="5_e3sih"]
+[ext_resource type="PackedScene" uid="uid://cyfns1d16eine" path="res://scenes/door/golden_door.tscn" id="7_2os1m"]
+[ext_resource type="Texture2D" uid="uid://bh14mwg0ibjh0" path="res://assets/bg.jpg" id="7_go7sj"]
+[ext_resource type="PackedScene" uid="uid://dvfbcrr63d6px" path="res://scenes/miscellaneous/rock_1.tscn" id="8_2aecg"]
+[ext_resource type="PackedScene" uid="uid://b6tidtismihmi" path="res://scenes/miscellaneous/bomb.tscn" id="8_15mv3"]
+[ext_resource type="PackedScene" uid="uid://6bnj2e0cs4gs" path="res://scenes/door/boss_door.tscn" id="8_go7sj"]
+[ext_resource type="PackedScene" uid="uid://rsbv1y4sqi5m" path="res://scenes/miscellaneous/rock_2.tscn" id="9_6dial"]
+[ext_resource type="PackedScene" uid="uid://8pm5i5u4bieo" path="res://scenes/miscellaneous/rock_3.tscn" id="10_6dial"]
+[ext_resource type="PackedScene" uid="uid://i2iumpr7yawm" path="res://scenes/miscellaneous/item_altar.tscn" id="11_7nomh"]
+[ext_resource type="PackedScene" uid="uid://dewb0g303h7cr" path="res://scenes/miscellaneous/fireplace.tscn" id="12_1s4pk"]
+[ext_resource type="PackedScene" uid="uid://ddi34hirfjve8" path="res://scenes/miscellaneous/poop.tscn" id="13_x2xxo"]
+[ext_resource type="PackedScene" uid="uid://clj6f8n1ljcp8" path="res://scenes/miscellaneous/urn_1.tscn" id="14_isj1j"]
+[ext_resource type="PackedScene" uid="uid://bwgbduv68ma73" path="res://scenes/miscellaneous/urn_2.tscn" id="15_so66j"]
+[ext_resource type="PackedScene" uid="uid://dn07fx43ick7j" path="res://scenes/enemies/tracer_1.tscn" id="16_k8ld0"]
+[ext_resource type="Texture2D" uid="uid://kaaku0kinowg" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Rooms - Shop.png" id="16_so66j"]
+[ext_resource type="PackedScene" uid="uid://drk6y16c1ihho" path="res://scenes/enemies/tracer_2.tscn" id="17_mbb35"]
+[ext_resource type="PackedScene" uid="uid://jn82cmp2t5el" path="res://scenes/door/golden_shop_door.tscn" id="17_tr1x6"]
+[ext_resource type="Texture2D" uid="uid://c08ojtub1sitp" path="res://assets/Hanging_Shopkeeper.webp" id="18_d5akn"]
+[ext_resource type="PackedScene" uid="uid://dcnrtiw28oeu" path="res://scenes/enemies/normal_fly.tscn" id="19_wbtxt"]
+[ext_resource type="Texture2D" uid="uid://dej2vo84jf13u" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Miscellaneous - Item Glow Effects.png" id="19_x2fux"]
+[ext_resource type="PackedScene" uid="uid://q1h8agtxpjx" path="res://scenes/enemies/shooting_fly.tscn" id="21_s7g0b"]
+[ext_resource type="Texture2D" uid="uid://cchj72ue3bole" path="res://assets/font.png" id="22_1aans"]
+[ext_resource type="Texture2D" uid="uid://l3r3sl8x6as3" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Rooms - Doors.png" id="23_mmfjm"]
+[ext_resource type="PackedScene" uid="uid://biyqsp22dn5ot" path="res://scenes/enemies/restore_tracer_1.tscn" id="25_iw4em"]
+[ext_resource type="PackedScene" uid="uid://dtipjkgb3hl7d" path="res://scenes/enemies/restore_tracer_2.tscn" id="26_hnsmf"]
+[ext_resource type="PackedScene" uid="uid://c2y0w0twesacw" path="res://scenes/miscellaneous/metal_block.tscn" id="29_awarj"]
+[ext_resource type="PackedScene" uid="uid://87iascyxudhx" path="res://scenes/re_born_player.tscn" id="31_hg84p"]
+[ext_resource type="PackedScene" uid="uid://ks66k120x7ry" path="res://scenes/enemies/boss_1.tscn" id="31_uuj1x"]
+[ext_resource type="Texture2D" uid="uid://2v3s24kwlu1d" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Items - Ankh.png" id="32_nossa"]
+[ext_resource type="Texture2D" uid="uid://kewtbhw67pyl" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Items - Soy Milk.png" id="33_hjqri"]
+[ext_resource type="Texture2D" uid="uid://8vu4rj48em5j" path="res://assets/Collectible_Ankh_icon.webp" id="36_q0ron"]
+[ext_resource type="Script" uid="uid://cvfp8fl48dpu4" path="res://scripts/ui.gd" id="38_y0ove"]
+[ext_resource type="Texture2D" uid="uid://bx17ryh6b51vs" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Miscellaneous - UI Hearts.png" id="39_awarj"]
+[ext_resource type="Texture2D" uid="uid://cfvenv655pr8q" path="res://assets/Bomba.png" id="40_uuj1x"]
+[ext_resource type="Texture2D" uid="uid://dwy50lpih5wws" path="res://assets/Penny.webp" id="41_3x5jj"]
+[ext_resource type="Texture2D" uid="uid://0jusprgmd2t5" path="res://assets/white bg.jpg" id="42_75ls7"]
+[ext_resource type="Texture2D" uid="uid://d4aaynnfdhhlj" path="res://assets/gamemenu.png" id="43_gwsl1"]
+[ext_resource type="Texture2D" uid="uid://c5evycsx8vqym" path="res://assets/menuoverlay.png" id="44_lkded"]
+[ext_resource type="Texture2D" uid="uid://db1xbcb4ptfmp" path="res://assets/menushadow.png" id="45_ensge"]
+[ext_resource type="Texture2D" uid="uid://dvmnn3j7arean" path="res://assets/fly.png" id="45_y0ove"]
+[ext_resource type="Texture2D" uid="uid://dops1yk7jm38e" path="res://assets/titlemenu.png" id="46_qb2q0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4nkto"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(-0.178978, -0.614174, 234.025, 156.145)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fcfvj"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(0.128487, -0.279097, 233.875, 156.129)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3sih"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(1503, 99, 337, 182)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_15mv3"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(525.053, 3.98886, 314.807, 76.4714)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pa8r4"]
+size = Vector2(828, 446)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5xbjy"]
+size = Vector2(905, 73)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fcfvj"]
+size = Vector2(58.4905, 202.58)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_nossa"]
+b = Vector2(-1.52588e-05, 230.189)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7gny6"]
+size = Vector2(43.3962, 54.717)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2y5yt"]
+atlas = ExtResource("4_pa8r4")
+region = Rect2(3, 3, 442, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2os1m"]
+atlas = ExtResource("5_e3sih")
+region = Rect2(4453, 72, 402, 257)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2aecg"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(483, 127, 130, 182)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_go7sj"]
+size = Vector2(322, 451.125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4nkto"]
+size = Vector2(357, 62)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2os1m"]
+size = Vector2(105, 485)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6dial"]
+atlas = ExtResource("4_pa8r4")
+region = Rect2(893, 3, 442, 286)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_s7g0b"]
+b = Vector2(0, 189.623)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s7g0b"]
+atlas = ExtResource("16_so66j")
+region = Rect2(3, 3, 234, 156)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mmfjm"]
+atlas = ExtResource("16_so66j")
+region = Rect2(3, 3, 234, 155)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k8ld0"]
+atlas = ExtResource("16_so66j")
+region = Rect2(3, 3, 234, 156)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mbb35"]
+atlas = ExtResource("16_so66j")
+region = Rect2(3, 3, 234, 156)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2aecg"]
+size = Vector2(78.915, 490.236)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7nomh"]
+atlas = ExtResource("5_e3sih")
+region = Rect2(2334, 19, 563, 365)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iw4em"]
+atlas = ExtResource("18_d5akn")
+region = Rect2(0, 0, 28, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hnsmf"]
+atlas = ExtResource("19_x2fux")
+region = Rect2(138, 4, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v0i6o"]
+atlas = ExtResource("22_1aans")
+region = Rect2(179, 111, 33, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bamb7"]
+atlas = ExtResource("22_1aans")
+region = Rect2(189, 563, 17, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8jqp6"]
+atlas = ExtResource("22_1aans")
+region = Rect2(260, 84, 18, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jscgt"]
+atlas = ExtResource("22_1aans")
+region = Rect2(190, 564, 16, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7gny6"]
+atlas = ExtResource("5_e3sih")
+region = Rect2(1695, 53, 524, 308)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1s4pk"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(0, 0, 234, 156)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x2xxo"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(0, 208, 234, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2cbcq"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(0, 223, 234, 89)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_isj1j"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(0, 60, 234, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_so66j"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(234, 60, 234, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tr1x6"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(52, 364, 182, 104)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5akn"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(286, 371, 182, 97)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7nomh"]
+size = Vector2(836, 898)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6dial"]
+size = Vector2(77, 943)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_go7sj"]
+atlas = ExtResource("4_pa8r4")
+region = Rect2(786, 1234, 442, 468)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbtxt"]
+atlas = ExtResource("5_e3sih")
+region = Rect2(3, 584, 662, 702)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x2fux"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(234, 156, 234, 156)
+
+[sub_resource type="Animation" id="Animation_mye3x"]
+resource_name = "door_abled"
+length = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node2D/left_board:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-7, 2.429), Vector2(-7.7, 6.429), Vector2(-6.5, -1.571), Vector2(-7, 2.429), Vector2(-17.8, 2.429)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Node2D/right_board:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(7.5, 2.429), Vector2(8.2, 6.429), Vector2(7, -1.571), Vector2(7.5, 2.429), Vector2(18.4, 2.429)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Node2D/left_board:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Node2D/right_board:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Node2D/doorframe:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -3.2), Vector2(0, 0.8), Vector2(0, -7.2), Vector2(0, -3.2)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Node2D/doorframe:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Node2D/light:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.16),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, false]
+}
+
+[sub_resource type="Animation" id="Animation_wtjks"]
+resource_name = "door_disabled"
+length = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node2D/left_board:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-17.8, 2.429), Vector2(-18.8, 6.429), Vector2(-16, -1.571), Vector2(-17.8, 2.429), Vector2(-7, 2.429)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Node2D/left_board:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Node2D/right_board:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(18.4, 2.429), Vector2(19.4, 6.429), Vector2(16.6, -1.571), Vector2(18.4, 2.429), Vector2(7.5, 2.429)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Node2D/right_board:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Node2D/doorframe:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -3.2), Vector2(0, 0.8), Vector2(0, -7.2), Vector2(0, -3.2)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Node2D/doorframe:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Node2D/door_open:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Node2D/door_open:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0.166, 2.429), Vector2(0.166, 6.429), Vector2(0.166, -1.571), Vector2(0.166, 2.429)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Node2D/light:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.18),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_kvuuv"]
+_data = {
+&"door_abled": SubResource("Animation_mye3x"),
+&"door_disabled": SubResource("Animation_wtjks")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s6twi"]
+atlas = ExtResource("23_mmfjm")
+region = Rect2(611, 274, 25, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2evs"]
+atlas = ExtResource("23_mmfjm")
+region = Rect2(545, 322, 15, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lk2uw"]
+atlas = ExtResource("23_mmfjm")
+region = Rect2(623, 322, 16, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wcd7x"]
+atlas = ExtResource("1_5xbjy")
+region = Rect2(216, 20, 18, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlcdo"]
+atlas = ExtResource("23_mmfjm")
+region = Rect2(529, 261, 61, 39)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3wcto"]
+atlas = ExtResource("23_mmfjm")
+region = Rect2(593, 412, 61, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nossa"]
+atlas = ExtResource("19_x2fux")
+region = Rect2(138, 4, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e7dp7"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(8, 75, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_heg2o"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(8, 119, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7l3my"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(40, 119, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wpwty"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(72, 119, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k1ftt"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(104, 119, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_72ydi"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(136, 119, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a6jtq"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(168, 119, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ylhq4"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(200, 119, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_topac"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(232, 119, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1mh2k"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(264, 119, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sds86"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(296, 119, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uhxwd"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(40, 75, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ox0yq"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(72, 75, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uhdng"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(104, 75, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2jmcb"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(136, 75, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_prnsb"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(168, 75, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x2pri"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(200, 75, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wglbc"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(232, 75, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lubh4"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(264, 75, 32, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dnbhy"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(296, 75, 32, 22)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gbyju"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e7dp7")
+}],
+"loop": false,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_heg2o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7l3my")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wpwty")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k1ftt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_72ydi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a6jtq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ylhq4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_topac")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1mh2k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sds86")
+}],
+"loop": false,
+"name": &"walk_right",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e7dp7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uhxwd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ox0yq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uhdng")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2jmcb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_prnsb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2pri")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wglbc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lubh4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dnbhy")
+}],
+"loop": false,
+"name": &"walk_up_down",
+"speed": 20.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0ron"]
+atlas = ExtResource("32_nossa")
+region = Rect2(16, 82, 7, 7)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tdlki"]
+atlas = ExtResource("32_nossa")
+region = Rect2(19, 17, 6, 7)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v8pws"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q0ron")
+}],
+"loop": true,
+"name": &"down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tdlki")
+}],
+"loop": true,
+"name": &"left_right",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mhc4f"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(4, 21, 40, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0wu4g"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(44, 21, 40, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mkcpc"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(244, 21, 40, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cy1nr"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(84, 21, 40, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nwplj"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(164, 21, 40, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fajfp"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(284, 21, 40, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w3x8t"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(124, 21, 40, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r1rdu"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(204, 21, 40, 34)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_844lg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mhc4f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0wu4g")
+}],
+"loop": false,
+"name": &"downward_attack",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mhc4f")
+}],
+"loop": false,
+"name": &"face_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mkcpc")
+}],
+"loop": false,
+"name": &"face_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cy1nr")
+}],
+"loop": false,
+"name": &"face_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nwplj")
+}],
+"loop": false,
+"name": &"face_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mkcpc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fajfp")
+}],
+"loop": false,
+"name": &"left_attack",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cy1nr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w3x8t")
+}],
+"loop": false,
+"name": &"right_attack",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nwplj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r1rdu")
+}],
+"loop": false,
+"name": &"upward_attack",
+"speed": 6.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v8pws"]
+atlas = ExtResource("33_hjqri")
+region = Rect2(64, 86, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wa552"]
+atlas = ExtResource("33_hjqri")
+region = Rect2(96, 86, 24, 14)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_v0i6o"]
+load_path = "res://.godot/imported/PC _ Computer - The Binding of Isaac_ Rebirth - Items - Soy Milk.png-0621934783bf5b9e389f54d983b9a439.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rscm6"]
+atlas = SubResource("CompressedTexture2D_v0i6o")
+region = Rect2(5, 87, 14, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wom8k"]
+atlas = SubResource("CompressedTexture2D_v0i6o")
+region = Rect2(37, 88, 14, 12)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wa552"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v8pws")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wa552")
+}],
+"loop": false,
+"name": &"left_right_attack",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v8pws")
+}],
+"loop": true,
+"name": &"left_right_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rscm6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wom8k")
+}],
+"loop": false,
+"name": &"up_down_attack",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rscm6")
+}],
+"loop": true,
+"name": &"up_down_idle",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hjqri"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(76, 289, 28, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hg84p"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(125, 281, 44, 46)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0bysi"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(202, 231, 28, 31)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1aans"]
+atlas = ExtResource("3_4nkto")
+region = Rect2(76, 289, 28, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q0ron"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hjqri")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hg84p")
+}],
+"loop": false,
+"name": &"dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_0bysi")
+}],
+"loop": false,
+"name": &"get_item",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1aans")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y0ove"]
+atlas = ExtResource("33_hjqri")
+region = Rect2(107, 14, 14, 20)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0gm3m"]
+radius = 14.0
+height = 36.0
+
+[sub_resource type="Gradient" id="Gradient_e3sih"]
+offsets = PackedFloat32Array(0, 0.00649351, 0.00649351, 0.733766)
+colors = PackedColorArray(1, 1, 1, 1, 0.353982, 0.353982, 0.353982, 1, 0.411224, 0.411224, 0.411224, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_2y5yt"]
+gradient = SubResource("Gradient_e3sih")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p7vwb"]
+atlas = ExtResource("39_awarj")
+region = Rect2(1, 1, 15, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gdt2y"]
+atlas = ExtResource("39_awarj")
+region = Rect2(17, 1, 15, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x4jx1"]
+atlas = ExtResource("39_awarj")
+region = Rect2(33, 1, 15, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yev5y"]
+atlas = ExtResource("39_awarj")
+region = Rect2(1, 17, 15, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8dubc"]
+atlas = ExtResource("39_awarj")
+region = Rect2(17, 17, 15, 14)
+
+[sub_resource type="Animation" id="Animation_7dvkv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("start_panel/shadow:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(576, 324)]
+}
+
+[sub_resource type="Animation" id="Animation_cgfq5"]
+resource_name = "start"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("start_panel/shadow:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.329877, 1),
+"update": 0,
+"values": [Vector2(200, 600), Vector2(576, 324)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vdcm2"]
+_data = {
+&"RESET": SubResource("Animation_7dvkv"),
+&"start": SubResource("Animation_cgfq5")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wm3ai"]
+atlas = ExtResource("39_awarj")
+region = Rect2(1, 1, 15, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ktti3"]
+atlas = ExtResource("40_uuj1x")
+region = Rect2(20, 18, 60, 63)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7dvkv"]
+atlas = ExtResource("46_qb2q0")
+region = Rect2(0, 0, 480, 272)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3x5jj"]
+atlas = ExtResource("45_y0ove")
+region = Rect2(96, 0, 96, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_75ls7"]
+atlas = ExtResource("45_y0ove")
+region = Rect2(96, 80, 96, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gwsl1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3x5jj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_75ls7")
+}],
+"loop": true,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_awarj"]
+atlas = ExtResource("45_y0ove")
+region = Rect2(0, 0, 96, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uuj1x"]
+atlas = ExtResource("45_y0ove")
+region = Rect2(0, 80, 96, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3x5jj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_awarj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uuj1x")
+}],
+"loop": true,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vdcm2"]
+atlas = ExtResource("46_qb2q0")
+region = Rect2(8, 377, 150, 163)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qsv74"]
+atlas = ExtResource("46_qb2q0")
+region = Rect2(168, 377, 150, 163)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h1mc3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vdcm2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qsv74")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6rmj2"]
+atlas = ExtResource("42_75ls7")
+region = Rect2(6, 1, 827, 489)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vsj0x"]
+atlas = ExtResource("43_gwsl1")
+region = Rect2(0, 0, 480, 270)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qsv74"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h1mc3"]
+atlas = ExtResource("43_gwsl1")
+region = Rect2(37, 297, 105, 32)
+
+[node name="Level_1" type="Node2D"]
+script = ExtResource("1_0bysi")
+metadata/_edit_vertical_guides_ = [1154.0, -575.0]
+metadata/_edit_horizontal_guides_ = [751.0, 1908.0, 2657.0, -714.0]
+
+[node name="Map1" type="Node2D" parent="."]
+texture_filter = 1
+script = ExtResource("1_2os1m")
+
+[node name="room1" type="Node2D" parent="Map1"]
+scale = Vector2(1.06, 1.06)
+metadata/_edit_group_ = true
+
+[node name="wall" type="Sprite2D" parent="Map1/room1"]
+position = Vector2(288.99, 192.66)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_4nkto")
+
+[node name="wall2" type="Sprite2D" parent="Map1/room1"]
+position = Vector2(801.19, 193.485)
+rotation = 3.14159
+scale = Vector2(2.47, -2.47)
+texture = SubResource("AtlasTexture_fcfvj")
+
+[node name="wall3" type="Sprite2D" parent="Map1/room1"]
+position = Vector2(288.99, 516.735)
+scale = Vector2(2.47, -2.47)
+texture = SubResource("AtlasTexture_4nkto")
+
+[node name="wall4" type="Sprite2D" parent="Map1/room1"]
+position = Vector2(801.19, 515.975)
+rotation = 3.14159
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_fcfvj")
+
+[node name="tile" type="Sprite2D" parent="Map1/room1"]
+position = Vector2(544.615, 354.735)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_e3sih")
+
+[node name="instruction" type="Sprite2D" parent="Map1/room1"]
+position = Vector2(546, 346)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_15mv3")
+
+[node name="tile_area1" type="Area2D" parent="Map1/room1"]
+position = Vector2(544, 352)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/tile_area1"]
+shape = SubResource("RectangleShape2D_pa8r4")
+
+[node name="walls" type="Node2D" parent="Map1/room1"]
+
+[node name="uppper_wall" type="StaticBody2D" parent="Map1/room1/walls"]
+position = Vector2(544, 28)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/walls/uppper_wall"]
+shape = SubResource("RectangleShape2D_5xbjy")
+
+[node name="lower_wall" type="StaticBody2D" parent="Map1/room1/walls"]
+position = Vector2(545.283, 621.698)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/walls/lower_wall"]
+shape = SubResource("RectangleShape2D_5xbjy")
+
+[node name="left_wall" type="StaticBody2D" parent="Map1/room1/walls"]
+position = Vector2(91.5094, 166.981)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/walls/left_wall"]
+shape = SubResource("RectangleShape2D_fcfvj")
+
+[node name="left_wall2" type="StaticBody2D" parent="Map1/room1/walls"]
+position = Vector2(90, 530)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/walls/left_wall2"]
+shape = SubResource("RectangleShape2D_fcfvj")
+
+[node name="right_wall" type="StaticBody2D" parent="Map1/room1/walls"]
+position = Vector2(1000, 166.981)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/walls/right_wall"]
+shape = SubResource("RectangleShape2D_fcfvj")
+
+[node name="right_wall2" type="StaticBody2D" parent="Map1/room1/walls"]
+position = Vector2(1001, 537)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/walls/right_wall2"]
+shape = SubResource("RectangleShape2D_fcfvj")
+
+[node name="objects_wall" type="StaticBody2D" parent="Map1/room1/walls"]
+position = Vector2(119.811, 231.132)
+collision_layer = 254
+collision_mask = 254
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/walls/objects_wall"]
+shape = SubResource("SegmentShape2D_nossa")
+
+[node name="objects_wall2" type="StaticBody2D" parent="Map1/room1/walls"]
+position = Vector2(971.698, 236.792)
+collision_layer = 254
+collision_mask = 254
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/walls/objects_wall2"]
+shape = SubResource("SegmentShape2D_nossa")
+
+[node name="objects_wall3" type="StaticBody2D" parent="Map1/room1/walls"]
+position = Vector2(652.83, 63.2076)
+rotation = 1.5708
+collision_layer = 254
+collision_mask = 254
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/walls/objects_wall3"]
+shape = SubResource("SegmentShape2D_nossa")
+
+[node name="upper_door" parent="Map1/room1" instance=ExtResource("7_2os1m")]
+position = Vector2(544.288, 90.431)
+
+[node name="left_door" parent="Map1/room1" instance=ExtResource("2_4nkto")]
+position = Vector2(90.566, 346)
+rotation = -1.5708
+
+[node name="right_door" parent="Map1/room1" instance=ExtResource("2_4nkto")]
+position = Vector2(999.057, 346)
+rotation = 1.5708
+
+[node name="upperarea1" type="Area2D" parent="Map1/room1"]
+position = Vector2(543.396, 90.566)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/upperarea1"]
+position = Vector2(-4.49846e-07, 0)
+shape = SubResource("RectangleShape2D_7gny6")
+
+[node name="leftarea1" type="Area2D" parent="Map1/room1"]
+position = Vector2(90.566, 346)
+rotation = 1.5708
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/leftarea1"]
+position = Vector2(-4.49846e-07, 0)
+shape = SubResource("RectangleShape2D_7gny6")
+
+[node name="rightarea1" type="Area2D" parent="Map1/room1"]
+position = Vector2(999.057, 346)
+rotation = 1.5708
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room1/rightarea1"]
+position = Vector2(-4.49846e-07, 0)
+shape = SubResource("RectangleShape2D_7gny6")
+
+[node name="shadow" type="Sprite2D" parent="Map1/room1"]
+position = Vector2(544.34, 353.774)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_2y5yt")
+
+[node name="overlay" type="Sprite2D" parent="Map1/room1"]
+modulate = Color(1, 1, 1, 0.333333)
+position = Vector2(543.396, 354.245)
+scale = Vector2(2.70816, 2.75677)
+texture = SubResource("AtlasTexture_2os1m")
+
+[node name="room2" type="Node2D" parent="Map1"]
+metadata/_edit_group_ = true
+
+[node name="Bg" type="Sprite2D" parent="Map1/room2"]
+position = Vector2(577, -353)
+scale = Vector2(0.601042, 0.653704)
+texture = ExtResource("7_go7sj")
+
+[node name="wall" type="Sprite2D" parent="Map1/room2"]
+position = Vector2(670.79, -417.615)
+rotation = 1.5708
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_4nkto")
+
+[node name="wall2" type="Sprite2D" parent="Map1/room2"]
+position = Vector2(475.1, -288.76)
+rotation = -1.5708
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_4nkto")
+
+[node name="wall3" type="Sprite2D" parent="Map1/room2"]
+position = Vector2(670.795, -288.785)
+rotation = 1.5708
+scale = Vector2(-2.47, 2.47)
+texture = SubResource("AtlasTexture_4nkto")
+
+[node name="wall4" type="Sprite2D" parent="Map1/room2"]
+position = Vector2(475.105, -417.61)
+rotation = -1.5708
+scale = Vector2(-2.47, 2.47)
+texture = SubResource("AtlasTexture_4nkto")
+
+[node name="tile" type="Sprite2D" parent="Map1/room2"]
+position = Vector2(573, -353)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_2aecg")
+
+[node name="tile_area2" type="Area2D" parent="Map1/room2"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room2/tile_area2"]
+position = Vector2(572, -353.563)
+shape = SubResource("RectangleShape2D_go7sj")
+
+[node name="walls" type="Node2D" parent="Map1/room2"]
+
+[node name="uppper_wall" type="StaticBody2D" parent="Map1/room2/walls"]
+position = Vector2(579, -678)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room2/walls/uppper_wall"]
+shape = SubResource("RectangleShape2D_5xbjy")
+
+[node name="lower_wall" type="StaticBody2D" parent="Map1/room2/walls"]
+position = Vector2(357, -87)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room2/walls/lower_wall"]
+position = Vector2(-17.5, -4)
+shape = SubResource("RectangleShape2D_4nkto")
+
+[node name="lower_wall2" type="StaticBody2D" parent="Map1/room2/walls"]
+position = Vector2(820, -91)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room2/walls/lower_wall2"]
+shape = SubResource("RectangleShape2D_4nkto")
+
+[node name="left_wall" type="StaticBody2D" parent="Map1/room2/walls"]
+position = Vector2(352, -377)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room2/walls/left_wall"]
+shape = SubResource("RectangleShape2D_2os1m")
+
+[node name="right_wall" type="StaticBody2D" parent="Map1/room2/walls"]
+position = Vector2(794, -378)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room2/walls/right_wall"]
+shape = SubResource("RectangleShape2D_2os1m")
+
+[node name="objects_wall" type="StaticBody2D" parent="Map1/room2/walls"]
+position = Vector2(687, -121)
+rotation = 1.5708
+collision_layer = 254
+collision_mask = 254
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room2/walls/objects_wall"]
+shape = SubResource("SegmentShape2D_nossa")
+
+[node name="lower_door" parent="Map1/room2" instance=ExtResource("7_2os1m")]
+position = Vector2(574.81, -90)
+rotation = 3.14159
+
+[node name="lowerarea2" type="Area2D" parent="Map1/room2"]
+position = Vector2(575, -90)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room2/lowerarea2"]
+position = Vector2(-4.49846e-07, 0)
+shape = SubResource("RectangleShape2D_7gny6")
+
+[node name="shadow" type="Sprite2D" parent="Map1/room2"]
+position = Vector2(576, -353.2)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_6dial")
+
+[node name="rock" type="Node2D" parent="Map1/room2"]
+scale = Vector2(1.06, 1.06)
+
+[node name="rock1" parent="Map1/room2/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(416.981, -516.038)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock2" parent="Map1/room2/rock" instance=ExtResource("9_6dial")]
+position = Vector2(416.981, -455.66)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock3" parent="Map1/room2/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(478.302, -516.038)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock4" parent="Map1/room2/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(416.981, -395.283)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock5" parent="Map1/room2/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(416.981, -334.906)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock6" parent="Map1/room2/rock" instance=ExtResource("10_6dial")]
+position = Vector2(478.302, -455.66)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock7" parent="Map1/room2/rock" instance=ExtResource("10_6dial")]
+position = Vector2(539.623, -516.038)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock8" parent="Map1/room2/rock" instance=ExtResource("9_6dial")]
+position = Vector2(600.943, -516.038)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock9" parent="Map1/room2/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(600.943, -455.66)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock10" parent="Map1/room2/rock" instance=ExtResource("10_6dial")]
+position = Vector2(662.264, -516.038)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock11" parent="Map1/room2/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(662.264, -455.66)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock12" parent="Map1/room2/rock" instance=ExtResource("9_6dial")]
+position = Vector2(478.302, -334.906)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock13" parent="Map1/room2/rock" instance=ExtResource("9_6dial")]
+position = Vector2(600.943, -334.906)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock14" parent="Map1/room2/rock" instance=ExtResource("10_6dial")]
+position = Vector2(662.264, -395.283)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock15" parent="Map1/room2/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(662.264, -334.906)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="item_altar" parent="Map1/room2" instance=ExtResource("11_7nomh")]
+position = Vector2(572, -476)
+
+[node name="fireplace" parent="Map1/room2" instance=ExtResource("12_1s4pk")]
+position = Vector2(572, -382)
+
+[node name="room3" type="Node2D" parent="Map1"]
+position = Vector2(1154, 0)
+scale = Vector2(1.06, 1.06)
+metadata/_edit_group_ = true
+
+[node name="wall" type="Sprite2D" parent="Map1/room3"]
+position = Vector2(288.99, 192.66)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_4nkto")
+
+[node name="wall2" type="Sprite2D" parent="Map1/room3"]
+position = Vector2(801.19, 193.485)
+rotation = 3.14159
+scale = Vector2(2.47, -2.47)
+texture = SubResource("AtlasTexture_fcfvj")
+
+[node name="wall3" type="Sprite2D" parent="Map1/room3"]
+position = Vector2(288.99, 516.735)
+scale = Vector2(2.47, -2.47)
+texture = SubResource("AtlasTexture_4nkto")
+
+[node name="wall4" type="Sprite2D" parent="Map1/room3"]
+position = Vector2(801.19, 515.975)
+rotation = 3.14159
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_fcfvj")
+
+[node name="tile" type="Sprite2D" parent="Map1/room3"]
+position = Vector2(544.615, 354.735)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_e3sih")
+
+[node name="tile_area3" type="Area2D" parent="Map1/room3"]
+position = Vector2(544, 352)
+collision_mask = 5
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/tile_area3"]
+shape = SubResource("RectangleShape2D_pa8r4")
+
+[node name="walls" type="Node2D" parent="Map1/room3"]
+
+[node name="uppper_wall" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(544, 28)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/uppper_wall"]
+shape = SubResource("RectangleShape2D_5xbjy")
+
+[node name="lower_wall" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(322, 619)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/lower_wall"]
+position = Vector2(-17.5, -4)
+shape = SubResource("RectangleShape2D_4nkto")
+
+[node name="lower_wall2" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(785, 615)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/lower_wall2"]
+shape = SubResource("RectangleShape2D_4nkto")
+
+[node name="left_wall" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(92.4528, 169.811)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/left_wall"]
+shape = SubResource("RectangleShape2D_fcfvj")
+
+[node name="left_wall2" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(90, 530)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/left_wall2"]
+shape = SubResource("RectangleShape2D_fcfvj")
+
+[node name="right_wall" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(1000, 167.925)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/right_wall"]
+shape = SubResource("RectangleShape2D_fcfvj")
+
+[node name="right_wall2" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(1001, 537)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/right_wall2"]
+shape = SubResource("RectangleShape2D_fcfvj")
+
+[node name="door_wall" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(968.868, 258.491)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/door_wall"]
+shape = SubResource("SegmentShape2D_s7g0b")
+
+[node name="door_wall2" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(120.755, 263.208)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/door_wall2"]
+shape = SubResource("SegmentShape2D_s7g0b")
+
+[node name="door_wall3" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(635.849, 582.076)
+rotation = 1.5708
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/door_wall3"]
+shape = SubResource("SegmentShape2D_s7g0b")
+
+[node name="objects_wall" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(655.66, 585.849)
+rotation = 1.5708
+collision_layer = 254
+collision_mask = 254
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/objects_wall"]
+shape = SubResource("SegmentShape2D_nossa")
+
+[node name="objects_wall2" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(120.755, 230.189)
+collision_layer = 254
+collision_mask = 254
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/objects_wall2"]
+shape = SubResource("SegmentShape2D_nossa")
+
+[node name="objects_wall3" type="StaticBody2D" parent="Map1/room3/walls"]
+position = Vector2(972.642, 234.906)
+collision_layer = 254
+collision_mask = 254
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/walls/objects_wall3"]
+shape = SubResource("SegmentShape2D_nossa")
+
+[node name="lower_door" parent="Map1/room3" instance=ExtResource("2_4nkto")]
+position = Vector2(544.5, 619.04)
+rotation = -3.14159
+
+[node name="left_door" parent="Map1/room3" instance=ExtResource("2_4nkto")]
+position = Vector2(90.566, 346)
+rotation = -1.5708
+
+[node name="right_door" parent="Map1/room3" instance=ExtResource("7_2os1m")]
+position = Vector2(1000, 346)
+rotation = 1.5708
+
+[node name="leftarea3" type="Area2D" parent="Map1/room3"]
+position = Vector2(90.566, 346.226)
+rotation = 1.5708
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/leftarea3"]
+position = Vector2(-4.49846e-07, 0)
+shape = SubResource("RectangleShape2D_7gny6")
+
+[node name="rightarea3" type="Area2D" parent="Map1/room3"]
+position = Vector2(999.057, 346)
+rotation = 1.5708
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/rightarea3"]
+position = Vector2(-4.49846e-07, 0)
+shape = SubResource("RectangleShape2D_7gny6")
+
+[node name="lowerarea3" type="Area2D" parent="Map1/room3"]
+position = Vector2(544.34, 618.868)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room3/lowerarea3"]
+position = Vector2(-4.49846e-07, 0)
+shape = SubResource("RectangleShape2D_7gny6")
+
+[node name="shadow" type="Sprite2D" parent="Map1/room3"]
+position = Vector2(545.87, 353.735)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_2y5yt")
+
+[node name="overlay" type="Sprite2D" parent="Map1/room3"]
+modulate = Color(1, 1, 1, 0.333333)
+position = Vector2(544.34, 354.245)
+scale = Vector2(2.70816, 2.75677)
+texture = SubResource("AtlasTexture_2os1m")
+
+[node name="rock" type="Node2D" parent="Map1/room3"]
+position = Vector2(-1088.68, 0)
+scale = Vector2(0.943, 0.943)
+
+[node name="rock1" parent="Map1/room3/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1320.56, 310.036)
+
+[node name="rock2" parent="Map1/room3/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1380.94, 310.979)
+
+[node name="rock3" parent="Map1/room3/rock" instance=ExtResource("10_6dial")]
+position = Vector2(1445.09, 310.979)
+
+[node name="rock4" parent="Map1/room3/rock" instance=ExtResource("9_6dial")]
+position = Vector2(1508.3, 309.092)
+
+[node name="rock5" parent="Map1/room3/rock" instance=ExtResource("10_6dial")]
+position = Vector2(1635.69, 166.07)
+
+[node name="rock6" parent="Map1/room3/rock" instance=ExtResource("9_6dial")]
+position = Vector2(1320.56, 430.791)
+
+[node name="rock7" parent="Map1/room3/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1569.62, 312.866)
+
+[node name="rock8" parent="Map1/room3/rock" instance=ExtResource("9_6dial")]
+position = Vector2(1383.77, 430.791)
+
+[node name="rock9" parent="Map1/room3/rock" instance=ExtResource("10_6dial")]
+position = Vector2(1446.98, 432.677)
+
+[node name="rock10" parent="Map1/room3/rock" instance=ExtResource("10_6dial")]
+position = Vector2(1576.22, 434.564)
+
+[node name="rock11" parent="Map1/room3/rock" instance=ExtResource("9_6dial")]
+position = Vector2(1641.69, 578.243)
+
+[node name="rock12" parent="Map1/room3/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1511.13, 433.621)
+
+[node name="rock13" parent="Map1/room3/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1892.69, 313.132)
+
+[node name="rock14" parent="Map1/room3/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1951.18, 314.076)
+
+[node name="rock15" parent="Map1/room3/rock" instance=ExtResource("10_6dial")]
+position = Vector2(2013.44, 314.076)
+
+[node name="rock16" parent="Map1/room3/rock" instance=ExtResource("9_6dial")]
+position = Vector2(2076.65, 314.076)
+
+[node name="rock17" parent="Map1/room3/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1827.77, 581.244)
+
+[node name="rock18" parent="Map1/room3/rock" instance=ExtResource("9_6dial")]
+position = Vector2(1890.8, 435.774)
+
+[node name="rock19" parent="Map1/room3/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(2137.97, 314.076)
+
+[node name="rock20" parent="Map1/room3/rock" instance=ExtResource("9_6dial")]
+position = Vector2(1953.82, 435.183)
+
+[node name="rock21" parent="Map1/room3/rock" instance=ExtResource("10_6dial")]
+position = Vector2(2017.02, 436.126)
+
+[node name="rock22" parent="Map1/room3/rock" instance=ExtResource("10_6dial")]
+position = Vector2(2140.61, 437.07)
+
+[node name="rock23" parent="Map1/room3/rock" instance=ExtResource("9_6dial")]
+position = Vector2(1823.77, 167.07)
+
+[node name="rock24" parent="Map1/room3/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(2078.34, 437.07)
+
+[node name="rock25" parent="Map1/room3/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1763.74, 167.07)
+
+[node name="rock26" parent="Map1/room3/rock" instance=ExtResource("9_6dial")]
+position = Vector2(1732.73, 311.131)
+
+[node name="rock27" parent="Map1/room3/rock" instance=ExtResource("10_6dial")]
+position = Vector2(1700.72, 166.07)
+
+[node name="rock28" parent="Map1/room3/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1572.66, 166.07)
+
+[node name="rock29" parent="Map1/room3/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1577.66, 581.244)
+
+[node name="rock30" parent="Map1/room3/rock" instance=ExtResource("10_6dial")]
+position = Vector2(1886.79, 168.071)
+
+[node name="rock31" parent="Map1/room3/rock" instance=ExtResource("9_6dial")]
+position = Vector2(1889.79, 579.243)
+
+[node name="rock32" parent="Map1/room3/rock" instance=ExtResource("10_6dial")]
+position = Vector2(1736.73, 437.184)
+
+[node name="poop" type="Node2D" parent="Map1/room3"]
+position = Vector2(-1088.68, 0)
+scale = Vector2(0.943, 0.943)
+
+[node name="poop" parent="Map1/room3/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(1575.66, 203.085)
+
+[node name="poop2" parent="Map1/room3/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(1579.66, 472.198)
+
+[node name="poop3" parent="Map1/room3/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(1889.79, 205.086)
+
+[node name="poop4" parent="Map1/room3/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(1891.8, 474.199)
+
+[node name="poop5" parent="Map1/room3/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(1573.66, 250.105)
+
+[node name="poop6" parent="Map1/room3/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(1579.66, 518.218)
+
+[node name="poop7" parent="Map1/room3/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(1892.8, 517.217)
+
+[node name="poop8" parent="Map1/room3/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(1890.8, 249.105)
+
+[node name="urn" type="Node2D" parent="Map1/room3"]
+position = Vector2(-1088.68, 0)
+scale = Vector2(0.943, 0.943)
+
+[node name="urn1" parent="Map1/room3/urn" instance=ExtResource("14_isj1j")]
+position = Vector2(1324.56, 141.059)
+
+[node name="urn2" parent="Map1/room3/urn" instance=ExtResource("14_isj1j")]
+position = Vector2(1326.56, 579.243)
+
+[node name="urn3" parent="Map1/room3/urn" instance=ExtResource("14_isj1j")]
+position = Vector2(2136.9, 141.059)
+
+[node name="urn4" parent="Map1/room3/urn" instance=ExtResource("15_so66j")]
+position = Vector2(2140.9, 580.244)
+
+[node name="enemies" type="Node2D" parent="Map1/room3"]
+position = Vector2(-1088.68, 0)
+scale = Vector2(0.943, 0.943)
+
+[node name="tracer1" parent="Map1/room3/enemies" instance=ExtResource("16_k8ld0")]
+position = Vector2(1471.62, 148.062)
+
+[node name="tracer2" parent="Map1/room3/enemies" instance=ExtResource("16_k8ld0")]
+position = Vector2(2072.87, 566.238)
+
+[node name="tracer3" parent="Map1/room3/enemies" instance=ExtResource("16_k8ld0")]
+position = Vector2(1990.84, 146.061)
+
+[node name="tracer4" parent="Map1/room3/enemies" instance=ExtResource("16_k8ld0")]
+position = Vector2(2071.87, 148.062)
+
+[node name="tracer5" parent="Map1/room3/enemies" instance=ExtResource("17_mbb35")]
+position = Vector2(1397.59, 148.062)
+
+[node name="tracer6" parent="Map1/room3/enemies" instance=ExtResource("16_k8ld0")]
+position = Vector2(1394.59, 558.234)
+
+[node name="tracer7" parent="Map1/room3/enemies" instance=ExtResource("17_mbb35")]
+position = Vector2(1989.84, 565.237)
+
+[node name="tracer8" parent="Map1/room3/enemies" instance=ExtResource("17_mbb35")]
+position = Vector2(1473.62, 559.235)
+
+[node name="room4" type="Node2D" parent="Map1"]
+position = Vector2(2308, 0)
+scale = Vector2(1.06, 1.06)
+metadata/_edit_group_ = true
+
+[node name="wall" type="Sprite2D" parent="Map1/room4"]
+position = Vector2(288.99, 192.66)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_s7g0b")
+
+[node name="wall2" type="Sprite2D" parent="Map1/room4"]
+position = Vector2(801.19, 193.485)
+rotation = 3.14159
+scale = Vector2(2.47, -2.47)
+texture = SubResource("AtlasTexture_mmfjm")
+
+[node name="wall3" type="Sprite2D" parent="Map1/room4"]
+position = Vector2(288.99, 516.735)
+scale = Vector2(2.47, -2.47)
+texture = SubResource("AtlasTexture_k8ld0")
+
+[node name="wall4" type="Sprite2D" parent="Map1/room4"]
+position = Vector2(801.19, 515.975)
+rotation = 3.14159
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_mbb35")
+
+[node name="tile_area4" type="Area2D" parent="Map1/room4"]
+position = Vector2(544, 352)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room4/tile_area4"]
+shape = SubResource("RectangleShape2D_pa8r4")
+
+[node name="walls" type="Node2D" parent="Map1/room4"]
+
+[node name="uppper_wall" type="StaticBody2D" parent="Map1/room4/walls"]
+position = Vector2(544, 28)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room4/walls/uppper_wall"]
+shape = SubResource("RectangleShape2D_5xbjy")
+
+[node name="lower_wall" type="StaticBody2D" parent="Map1/room4/walls"]
+position = Vector2(545.283, 621.698)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room4/walls/lower_wall"]
+shape = SubResource("RectangleShape2D_5xbjy")
+
+[node name="left_wall" type="StaticBody2D" parent="Map1/room4/walls"]
+position = Vector2(91.5093, 169.811)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room4/walls/left_wall"]
+shape = SubResource("RectangleShape2D_fcfvj")
+
+[node name="left_wall2" type="StaticBody2D" parent="Map1/room4/walls"]
+position = Vector2(89.9998, 530)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room4/walls/left_wall2"]
+shape = SubResource("RectangleShape2D_fcfvj")
+
+[node name="right_wall" type="StaticBody2D" parent="Map1/room4/walls"]
+position = Vector2(1009.43, 318.868)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room4/walls/right_wall"]
+shape = SubResource("RectangleShape2D_2aecg")
+
+[node name="objects_wall" type="StaticBody2D" parent="Map1/room4/walls"]
+position = Vector2(117.924, 236.792)
+collision_layer = 254
+collision_mask = 254
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room4/walls/objects_wall"]
+shape = SubResource("SegmentShape2D_nossa")
+
+[node name="left_door" parent="Map1/room4" instance=ExtResource("17_tr1x6")]
+position = Vector2(88.893, 346)
+rotation = -1.5708
+
+[node name="leftarea4" type="Area2D" parent="Map1/room4"]
+position = Vector2(90.566, 346)
+rotation = 1.5708
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room4/leftarea4"]
+position = Vector2(-4.49846e-07, 0)
+shape = SubResource("RectangleShape2D_7gny6")
+
+[node name="shadow" type="Sprite2D" parent="Map1/room4"]
+position = Vector2(545.87, 353.735)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_2y5yt")
+
+[node name="overlay" type="Sprite2D" parent="Map1/room4"]
+modulate = Color(1, 1, 1, 0.333333)
+position = Vector2(544.811, 354.245)
+scale = Vector2(1.93539, 1.94107)
+texture = SubResource("AtlasTexture_7nomh")
+
+[node name="rock" type="Node2D" parent="Map1/room4"]
+scale = Vector2(0.943, 0.943)
+
+[node name="rock1" parent="Map1/room4/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(314.132, 285.12)
+
+[node name="rock3" parent="Map1/room4/rock" instance=ExtResource("10_6dial")]
+position = Vector2(844.355, 282.118)
+
+[node name="fireplace" type="Node2D" parent="Map1/room4"]
+scale = Vector2(0.943, 0.943)
+
+[node name="fireplace" parent="Map1/room4/fireplace" instance=ExtResource("12_1s4pk")]
+position = Vector2(461.194, 254.107)
+
+[node name="fireplace2" parent="Map1/room4/fireplace" instance=ExtResource("12_1s4pk")]
+position = Vector2(695.292, 254.107)
+
+[node name="hanging_dead" type="Node2D" parent="Map1/room4"]
+z_index = 10
+position = Vector2(547.17, 155.66)
+
+[node name="hanging_dead" type="Sprite2D" parent="Map1/room4/hanging_dead"]
+scale = Vector2(2.47, 2.47)
+texture = ExtResource("18_d5akn")
+
+[node name="Sprite2D" type="Sprite2D" parent="Map1/room4/hanging_dead"]
+position = Vector2(0, -139.623)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_iw4em")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Map1/room4/hanging_dead"]
+modulate = Color(1, 1, 1, 0.627451)
+position = Vector2(0, 157.548)
+scale = Vector2(2.5, 1)
+texture = SubResource("AtlasTexture_hnsmf")
+
+[node name="ui" type="Node2D" parent="Map1/room4"]
+position = Vector2(461.321, 469.811)
+
+[node name="Sprite2D" type="Sprite2D" parent="Map1/room4/ui"]
+position = Vector2(-34.9057, -4.71698)
+scale = Vector2(1.5, 1.5)
+texture = SubResource("AtlasTexture_v0i6o")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Map1/room4/ui"]
+position = Vector2(2.83019, -6.60378)
+scale = Vector2(1.5, 1.5)
+texture = SubResource("AtlasTexture_bamb7")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Map1/room4/ui"]
+position = Vector2(197.17, -5.66038)
+scale = Vector2(1.5, 1.5)
+texture = SubResource("AtlasTexture_8jqp6")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Map1/room4/ui"]
+position = Vector2(226.415, -6.60377)
+scale = Vector2(1.5, 1.5)
+texture = SubResource("AtlasTexture_jscgt")
+
+[node name="room5" type="Node2D" parent="Map1"]
+position = Vector2(-1154, 0)
+scale = Vector2(1.06, 1.06)
+metadata/_edit_group_ = true
+
+[node name="wall" type="Sprite2D" parent="Map1/room5"]
+position = Vector2(288.99, 192.66)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_4nkto")
+
+[node name="wall2" type="Sprite2D" parent="Map1/room5"]
+position = Vector2(801.19, 193.485)
+rotation = 3.14159
+scale = Vector2(2.47, -2.47)
+texture = SubResource("AtlasTexture_fcfvj")
+
+[node name="wall3" type="Sprite2D" parent="Map1/room5"]
+position = Vector2(288.99, 516.735)
+scale = Vector2(2.47, -2.47)
+texture = SubResource("AtlasTexture_4nkto")
+
+[node name="wall4" type="Sprite2D" parent="Map1/room5"]
+position = Vector2(801.19, 515.975)
+rotation = 3.14159
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_fcfvj")
+
+[node name="tile" type="Sprite2D" parent="Map1/room5"]
+position = Vector2(544.615, 354.735)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_e3sih")
+
+[node name="tile_area5" type="Area2D" parent="Map1/room5"]
+position = Vector2(544, 352)
+collision_layer = 9
+collision_mask = 9
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room5/tile_area5"]
+shape = SubResource("RectangleShape2D_pa8r4")
+
+[node name="walls" type="Node2D" parent="Map1/room5"]
+
+[node name="uppper_wall" type="StaticBody2D" parent="Map1/room5/walls"]
+position = Vector2(544, 28)
+collision_mask = 19
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room5/walls/uppper_wall"]
+shape = SubResource("RectangleShape2D_5xbjy")
+
+[node name="lower_wall" type="StaticBody2D" parent="Map1/room5/walls"]
+position = Vector2(545.283, 621.698)
+collision_mask = 19
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room5/walls/lower_wall"]
+shape = SubResource("RectangleShape2D_5xbjy")
+
+[node name="left_wall" type="StaticBody2D" parent="Map1/room5/walls"]
+position = Vector2(79.2452, 334.906)
+collision_mask = 17
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room5/walls/left_wall"]
+shape = SubResource("RectangleShape2D_2aecg")
+
+[node name="right_wall" type="StaticBody2D" parent="Map1/room5/walls"]
+position = Vector2(1000.94, 166.981)
+collision_mask = 19
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room5/walls/right_wall"]
+shape = SubResource("RectangleShape2D_fcfvj")
+
+[node name="right_wall2" type="StaticBody2D" parent="Map1/room5/walls"]
+position = Vector2(1001, 537)
+collision_mask = 19
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room5/walls/right_wall2"]
+shape = SubResource("RectangleShape2D_fcfvj")
+
+[node name="door_wall" type="StaticBody2D" parent="Map1/room5/walls"]
+position = Vector2(969.811, 259.434)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room5/walls/door_wall"]
+shape = SubResource("SegmentShape2D_s7g0b")
+
+[node name="objects_wall" type="StaticBody2D" parent="Map1/room5/walls"]
+position = Vector2(973.585, 236.792)
+collision_layer = 254
+collision_mask = 254
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room5/walls/objects_wall"]
+shape = SubResource("SegmentShape2D_nossa")
+
+[node name="right_door" parent="Map1/room5" instance=ExtResource("2_4nkto")]
+position = Vector2(999.545, 346)
+rotation = 1.5708
+
+[node name="rightarea5" type="Area2D" parent="Map1/room5"]
+position = Vector2(999.057, 346)
+rotation = 1.5708
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room5/rightarea5"]
+position = Vector2(-4.49846e-07, 0)
+shape = SubResource("RectangleShape2D_7gny6")
+
+[node name="shadow" type="Sprite2D" parent="Map1/room5"]
+position = Vector2(545.87, 353.735)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_2y5yt")
+
+[node name="overlay" type="Sprite2D" parent="Map1/room5"]
+modulate = Color(1, 1, 1, 0.333333)
+position = Vector2(544.34, 354.245)
+scale = Vector2(2.07763, 2.30029)
+texture = SubResource("AtlasTexture_7gny6")
+
+[node name="rock" type="Node2D" parent="Map1/room5"]
+position = Vector2(1088.68, 0)
+scale = Vector2(0.943396, 0.943396)
+
+[node name="rock1" parent="Map1/room5/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(-515, 365)
+scale = Vector2(1.06, 1.06)
+
+[node name="rock2" parent="Map1/room5/rock" instance=ExtResource("9_6dial")]
+position = Vector2(-574, 415)
+
+[node name="rock3" parent="Map1/room5/rock" instance=ExtResource("10_6dial")]
+position = Vector2(-575, 309)
+
+[node name="rock4" parent="Map1/room5/rock" instance=ExtResource("10_6dial")]
+position = Vector2(-636, 363)
+
+[node name="poop" type="Node2D" parent="Map1/room5"]
+position = Vector2(1088.68, 0)
+scale = Vector2(0.943, 0.943)
+
+[node name="poop" parent="Map1/room5/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(-979.412, 145.061)
+
+[node name="poop2" parent="Map1/room5/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(-983.414, 579.243)
+
+[node name="poop3" parent="Map1/room5/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(-170.072, 144.061)
+
+[node name="poop4" parent="Map1/room5/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(-171.073, 579.243)
+
+[node name="enemies" type="Node2D" parent="Map1/room5"]
+position = Vector2(1088.68, 0)
+scale = Vector2(0.943, 0.943)
+
+[node name="normal_fly" parent="Map1/room5/enemies" instance=ExtResource("19_wbtxt")]
+position = Vector2(-975.411, 158.066)
+
+[node name="normal_fly2" parent="Map1/room5/enemies" instance=ExtResource("19_wbtxt")]
+position = Vector2(-173.074, 128.054)
+
+[node name="normal_fly3" parent="Map1/room5/enemies" instance=ExtResource("19_wbtxt")]
+position = Vector2(-982.414, 570.24)
+
+[node name="normal_fly4" parent="Map1/room5/enemies" instance=ExtResource("19_wbtxt")]
+position = Vector2(-169.072, 568.239)
+
+[node name="shooting_fly" parent="Map1/room5/enemies" instance=ExtResource("21_s7g0b")]
+position = Vector2(-577.243, 346.145)
+
+[node name="room6" type="Node2D" parent="Map1"]
+metadata/_edit_group_ = true
+
+[node name="Bg" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1731, 1329.5)
+scale = Vector2(0.601042, 1.0713)
+texture = ExtResource("7_go7sj")
+
+[node name="wall" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1473.13, 944.635)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_1s4pk")
+
+[node name="wall2" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1986.89, 944.61)
+scale = Vector2(-2.47, 2.47)
+texture = SubResource("AtlasTexture_1s4pk")
+
+[node name="wall3" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1472.99, 1714.69)
+scale = Vector2(2.47, -2.47)
+texture = SubResource("AtlasTexture_1s4pk")
+
+[node name="wall4" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1986.75, 1714.66)
+scale = Vector2(-2.47, -2.47)
+texture = SubResource("AtlasTexture_1s4pk")
+
+[node name="wall5" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1986.9, 1196.22)
+rotation = 3.14159
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_x2xxo")
+
+[node name="wall6" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1473, 1413.22)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_2cbcq")
+
+[node name="wall7" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1473, 1186.09)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_isj1j")
+
+[node name="wall8" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1986.9, 1373.84)
+rotation = 3.14159
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_isj1j")
+
+[node name="wall9" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1986.89, 1609.98)
+rotation = 3.14159
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_so66j")
+
+[node name="tile" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1537.36, 1008.88)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_tr1x6")
+
+[node name="tile2" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1922.67, 1254.58)
+rotation = 3.14159
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_d5akn")
+
+[node name="tile_area6" type="Area2D" parent="Map1/room6"]
+position = Vector2(1729, 1331)
+collision_mask = 29
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room6/tile_area6"]
+shape = SubResource("RectangleShape2D_7nomh")
+
+[node name="walls" type="Node2D" parent="Map1/room6"]
+
+[node name="uppper_wall" type="StaticBody2D" parent="Map1/room6/walls"]
+position = Vector2(1733, 777)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room6/walls/uppper_wall"]
+shape = SubResource("RectangleShape2D_5xbjy")
+
+[node name="lower_wall" type="StaticBody2D" parent="Map1/room6/walls"]
+position = Vector2(1507, 1819)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room6/walls/lower_wall"]
+position = Vector2(-17.5, -4)
+shape = SubResource("RectangleShape2D_4nkto")
+
+[node name="lower_wall2" type="StaticBody2D" parent="Map1/room6/walls"]
+position = Vector2(1970, 1815)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room6/walls/lower_wall2"]
+shape = SubResource("RectangleShape2D_4nkto")
+
+[node name="left_wall" type="StaticBody2D" parent="Map1/room6/walls"]
+position = Vector2(1264, 1299)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room6/walls/left_wall"]
+shape = SubResource("RectangleShape2D_6dial")
+
+[node name="right_wall" type="StaticBody2D" parent="Map1/room6/walls"]
+position = Vector2(2197, 1302)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room6/walls/right_wall"]
+shape = SubResource("RectangleShape2D_6dial")
+
+[node name="door_wall" type="StaticBody2D" parent="Map1/room6/walls"]
+position = Vector2(1821, 1783)
+rotation = 1.5708
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room6/walls/door_wall"]
+shape = SubResource("SegmentShape2D_s7g0b")
+
+[node name="objects_wall" type="StaticBody2D" parent="Map1/room6/walls"]
+position = Vector2(1841, 812)
+rotation = 1.5708
+collision_layer = 254
+collision_mask = 254
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room6/walls/objects_wall"]
+shape = SubResource("SegmentShape2D_nossa")
+
+[node name="objects_wall2" type="StaticBody2D" parent="Map1/room6/walls"]
+position = Vector2(1847, 1786)
+rotation = 1.5708
+collision_layer = 254
+collision_mask = 254
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room6/walls/objects_wall2"]
+shape = SubResource("SegmentShape2D_nossa")
+
+[node name="upper_door" parent="Map1/room6" instance=ExtResource("2_4nkto")]
+position = Vector2(1730.19, 840.905)
+
+[node name="boss_door" parent="Map1/room6" instance=ExtResource("8_go7sj")]
+position = Vector2(1730, 1818.42)
+rotation = 3.14159
+
+[node name="upperarea6" type="Area2D" parent="Map1/room6"]
+position = Vector2(1730, 841)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room6/upperarea6"]
+position = Vector2(-4.49846e-07, 0)
+shape = SubResource("RectangleShape2D_7gny6")
+
+[node name="lowerarea6" type="Area2D" parent="Map1/room6"]
+position = Vector2(1730, 1818)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room6/lowerarea6"]
+position = Vector2(-4.49846e-07, 0)
+shape = SubResource("RectangleShape2D_7gny6")
+
+[node name="shade" type="Sprite2D" parent="Map1/room6"]
+position = Vector2(1730, 1329.94)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_go7sj")
+
+[node name="overlay" type="Sprite2D" parent="Map1/room6"]
+modulate = Color(1, 1, 1, 0.333333)
+position = Vector2(1731, 1329.5)
+scale = Vector2(1.7432, 1.64815)
+texture = SubResource("AtlasTexture_wbtxt")
+
+[node name="rock" type="Node2D" parent="Map1/room6"]
+
+[node name="rock1" parent="Map1/room6/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1671, 1126)
+
+[node name="rock2" parent="Map1/room6/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1733, 1126)
+
+[node name="rock3" parent="Map1/room6/rock" instance=ExtResource("9_6dial")]
+position = Vector2(1796, 1124)
+
+[node name="rock4" parent="Map1/room6/rock" instance=ExtResource("10_6dial")]
+position = Vector2(1670, 1517)
+
+[node name="rock5" parent="Map1/room6/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1800, 1517)
+
+[node name="rock6" parent="Map1/room6/rock" instance=ExtResource("9_6dial")]
+position = Vector2(1735, 1514)
+
+[node name="rock7" parent="Map1/room6/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1733, 1258)
+
+[node name="rock8" parent="Map1/room6/rock" instance=ExtResource("8_2aecg")]
+position = Vector2(1732, 1316)
+
+[node name="rock9" parent="Map1/room6/rock" instance=ExtResource("10_6dial")]
+position = Vector2(1732, 1376)
+
+[node name="poop" type="Node2D" parent="Map1/room6"]
+
+[node name="poop" parent="Map1/room6/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(1734, 1444)
+
+[node name="poop2" parent="Map1/room6/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(1733, 1193)
+
+[node name="poop3" parent="Map1/room6/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(1344, 898)
+
+[node name="poop4" parent="Map1/room6/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(2112, 1749)
+
+[node name="poop5" parent="Map1/room6/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(1346, 1749)
+
+[node name="poop6" parent="Map1/room6/poop" instance=ExtResource("13_x2xxo")]
+position = Vector2(2111, 895)
+
+[node name="enemies" type="Node2D" parent="Map1/room6"]
+
+[node name="restore_tracer1" parent="Map1/room6/enemies" instance=ExtResource("25_iw4em")]
+position = Vector2(1624, 1302)
+
+[node name="shooting_fly" parent="Map1/room6/enemies" instance=ExtResource("21_s7g0b")]
+position = Vector2(1731, 1299)
+
+[node name="restore_tracer2" parent="Map1/room6/enemies" instance=ExtResource("26_hnsmf")]
+position = Vector2(1844, 1302)
+
+[node name="metal_block" parent="Map1/room6" instance=ExtResource("29_awarj")]
+position = Vector2(1487, 1314)
+scale = Vector2(1.06, 1.06)
+
+[node name="metal_block2" parent="Map1/room6" instance=ExtResource("29_awarj")]
+position = Vector2(1976, 1313)
+scale = Vector2(1.06, 1.06)
+
+[node name="room7" type="Node2D" parent="Map1"]
+position = Vector2(1154, 1905)
+scale = Vector2(1.06, 1.06)
+
+[node name="wall" type="Sprite2D" parent="Map1/room7"]
+position = Vector2(288.98, 195.488)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_x2fux")
+
+[node name="wall2" type="Sprite2D" parent="Map1/room7"]
+position = Vector2(799.69, 195.493)
+scale = Vector2(-2.47, 2.47)
+texture = SubResource("AtlasTexture_x2fux")
+
+[node name="wall3" type="Sprite2D" parent="Map1/room7"]
+position = Vector2(799.69, 516.751)
+rotation = 3.14159
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_x2fux")
+
+[node name="wall4" type="Sprite2D" parent="Map1/room7"]
+position = Vector2(288.984, 516.771)
+scale = Vector2(2.47, -2.47)
+texture = SubResource("AtlasTexture_x2fux")
+
+[node name="tile" type="Sprite2D" parent="Map1/room7"]
+position = Vector2(544.615, 354.735)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_e3sih")
+
+[node name="tile_area7" type="Area2D" parent="Map1/room7"]
+position = Vector2(544, 352)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room7/tile_area7"]
+shape = SubResource("RectangleShape2D_pa8r4")
+
+[node name="walls" type="Node2D" parent="Map1/room7"]
+
+[node name="uppper_wall" type="StaticBody2D" parent="Map1/room7/walls"]
+position = Vector2(544, 28)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room7/walls/uppper_wall"]
+shape = SubResource("RectangleShape2D_5xbjy")
+
+[node name="lower_wall" type="StaticBody2D" parent="Map1/room7/walls"]
+position = Vector2(545.283, 621.698)
+collision_mask = 3
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room7/walls/lower_wall"]
+shape = SubResource("RectangleShape2D_5xbjy")
+
+[node name="left_wall" type="StaticBody2D" parent="Map1/room7/walls"]
+position = Vector2(79.2451, 334.906)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room7/walls/left_wall"]
+shape = SubResource("RectangleShape2D_2aecg")
+
+[node name="right_wall" type="StaticBody2D" parent="Map1/room7/walls"]
+position = Vector2(1007.55, 334.906)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room7/walls/right_wall"]
+shape = SubResource("RectangleShape2D_2aecg")
+
+[node name="objects_wall" type="StaticBody2D" parent="Map1/room7/walls"]
+position = Vector2(656.604, 63.2076)
+rotation = 1.5708
+collision_layer = 254
+collision_mask = 254
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room7/walls/objects_wall"]
+shape = SubResource("SegmentShape2D_nossa")
+
+[node name="boss_door" type="Node2D" parent="Map1/room7"]
+texture_filter = 1
+position = Vector2(543.32, 90.346)
+scale = Vector2(2.47, 2.47)
+metadata/_edit_group_ = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Map1/room7/boss_door"]
+libraries = {
+&"": SubResource("AnimationLibrary_kvuuv")
+}
+
+[node name="Node2D" type="Node2D" parent="Map1/room7/boss_door"]
+
+[node name="door_open" type="Sprite2D" parent="Map1/room7/boss_door/Node2D"]
+position = Vector2(0.166, 2.429)
+texture = SubResource("AtlasTexture_s6twi")
+
+[node name="left_board" type="Sprite2D" parent="Map1/room7/boss_door/Node2D"]
+position = Vector2(-7, 2.429)
+texture = SubResource("AtlasTexture_d2evs")
+
+[node name="right_board" type="Sprite2D" parent="Map1/room7/boss_door/Node2D"]
+position = Vector2(7.5, 2.429)
+texture = SubResource("AtlasTexture_lk2uw")
+
+[node name="left_wall" type="Sprite2D" parent="Map1/room7/boss_door/Node2D"]
+position = Vector2(-24, 0)
+texture = SubResource("AtlasTexture_wcd7x")
+
+[node name="right_wall" type="Sprite2D" parent="Map1/room7/boss_door/Node2D"]
+position = Vector2(24, 0)
+texture = SubResource("AtlasTexture_wcd7x")
+
+[node name="doorframe" type="Sprite2D" parent="Map1/room7/boss_door/Node2D"]
+position = Vector2(0, -3.2)
+texture = SubResource("AtlasTexture_mlcdo")
+
+[node name="light" type="Sprite2D" parent="Map1/room7/boss_door/Node2D"]
+visible = false
+position = Vector2(0, 35.2227)
+texture = SubResource("AtlasTexture_3wcto")
+
+[node name="upperarea7" type="Area2D" parent="Map1/room7"]
+position = Vector2(543.396, 90.5661)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Map1/room7/upperarea7"]
+position = Vector2(-4.49846e-07, 0)
+shape = SubResource("RectangleShape2D_7gny6")
+
+[node name="shadow" type="Sprite2D" parent="Map1/room7"]
+position = Vector2(545.87, 353.735)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_2y5yt")
+
+[node name="overlay" type="Sprite2D" parent="Map1/room7"]
+modulate = Color(1, 1, 1, 0.333333)
+position = Vector2(544.811, 355.66)
+scale = Vector2(2.07943, 2.29111)
+texture = SubResource("AtlasTexture_7gny6")
+
+[node name="enemy" type="Node2D" parent="Map1/room7"]
+position = Vector2(-1088.68, -1797.17)
+scale = Vector2(0.943, 0.943)
+
+[node name="boss1" parent="Map1/room7/enemy" instance=ExtResource("31_uuj1x")]
+position = Vector2(2051.86, 2200.92)
+
+[node name="player" type="CharacterBody2D" parent="."]
+texture_filter = 1
+position = Vector2(571, 365)
+scale = Vector2(2.47, 2.47)
+collision_layer = 129
+script = ExtResource("1_rus8k")
+tears = ExtResource("2_5xbjy")
+bomb = ExtResource("8_15mv3")
+re_born_player = ExtResource("31_hg84p")
+
+[node name="Sprite2D" type="Sprite2D" parent="player"]
+position = Vector2(0, 20.6478)
+scale = Vector2(0.5, 0.25)
+texture = SubResource("AtlasTexture_nossa")
+
+[node name="body" type="AnimatedSprite2D" parent="player"]
+position = Vector2(0, 14)
+sprite_frames = SubResource("SpriteFrames_gbyju")
+animation = &"idle"
+
+[node name="Ankh" type="AnimatedSprite2D" parent="player"]
+position = Vector2(-0.809717, 13.3603)
+sprite_frames = SubResource("SpriteFrames_v8pws")
+animation = &"down"
+
+[node name="head" type="AnimatedSprite2D" parent="player"]
+sprite_frames = SubResource("SpriteFrames_844lg")
+animation = &"downward_attack"
+
+[node name="soy_milk" type="AnimatedSprite2D" parent="player"]
+visible = false
+position = Vector2(0, 4.04858)
+sprite_frames = SubResource("SpriteFrames_wa552")
+animation = &"up_down_idle"
+
+[node name="whole_body" type="AnimatedSprite2D" parent="player"]
+position = Vector2(0, 3.23887)
+sprite_frames = SubResource("SpriteFrames_q0ron")
+animation = &"get_item"
+
+[node name="soy_milk_icon" type="Sprite2D" parent="player"]
+visible = false
+position = Vector2(0, -23.8866)
+texture = SubResource("AtlasTexture_y0ove")
+
+[node name="ankh_icon" type="Sprite2D" parent="player"]
+visible = false
+position = Vector2(0.809717, -25.9109)
+texture = ExtResource("36_q0ron")
+
+[node name="collosion" type="CollisionShape2D" parent="player"]
+position = Vector2(0, 4)
+shape = SubResource("CapsuleShape2D_0gm3m")
+
+[node name="Camera2D" type="Camera2D" parent="player"]
+limit_left = 0
+limit_top = 0
+limit_right = 1154
+limit_bottom = 751
+limit_smoothed = true
+position_smoothing_enabled = true
+position_smoothing_speed = 10.0
+
+[node name="PointLight2D" type="PointLight2D" parent="player"]
+position = Vector2(0, 4.04858)
+scale = Vector2(3.5, 3.5)
+texture = SubResource("GradientTexture2D_2y5yt")
+offset = Vector2(0, 2.895)
+
+[node name="UI" type="CanvasLayer" parent="." node_paths=PackedStringArray("heart_1", "heart_2", "heart_3")]
+process_mode = 3
+script = ExtResource("38_y0ove")
+heart_1 = NodePath("Control/heart/heart1")
+heart_2 = NodePath("Control/heart/heart2")
+heart_3 = NodePath("Control/heart/heart3")
+full_heart = SubResource("AtlasTexture_p7vwb")
+half_heart = SubResource("AtlasTexture_gdt2y")
+hollow_heart = SubResource("AtlasTexture_x4jx1")
+full_soul_heart = SubResource("AtlasTexture_yev5y")
+half_soul_heart = SubResource("AtlasTexture_8dubc")
+
+[node name="Control" type="Control" parent="UI"]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+metadata/_edit_group_ = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="UI/Control"]
+libraries = {
+&"": SubResource("AnimationLibrary_vdcm2")
+}
+
+[node name="heart" type="NinePatchRect" parent="UI/Control"]
+layout_mode = 0
+offset_left = 99.0
+offset_top = 16.0
+offset_right = 139.0
+offset_bottom = 56.0
+scale = Vector2(1.01191, 0.980796)
+metadata/_edit_group_ = true
+
+[node name="heart1" type="TextureRect" parent="UI/Control/heart"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = SubResource("AtlasTexture_wm3ai")
+
+[node name="heart2" type="TextureRect" parent="UI/Control/heart"]
+layout_mode = 0
+offset_left = 37.0
+offset_right = 77.0
+offset_bottom = 40.0
+texture = SubResource("AtlasTexture_wm3ai")
+
+[node name="heart3" type="TextureRect" parent="UI/Control/heart"]
+layout_mode = 0
+offset_left = 74.0
+offset_right = 114.0
+offset_bottom = 40.0
+texture = SubResource("AtlasTexture_wm3ai")
+
+[node name="soul_heart1" type="TextureRect" parent="UI/Control/heart"]
+layout_mode = 0
+offset_left = 111.0
+offset_right = 151.0
+offset_bottom = 40.0
+
+[node name="soul_heart2" type="TextureRect" parent="UI/Control/heart"]
+layout_mode = 0
+offset_left = 148.0
+offset_right = 188.0
+offset_bottom = 40.0
+
+[node name="soul_heart3" type="TextureRect" parent="UI/Control/heart"]
+layout_mode = 0
+offset_left = 185.0
+offset_right = 225.0
+offset_bottom = 40.0
+
+[node name="soul_heart4" type="TextureRect" parent="UI/Control/heart"]
+layout_mode = 0
+offset_top = 35.0
+offset_right = 40.0
+offset_bottom = 75.0
+
+[node name="soul_heart5" type="TextureRect" parent="UI/Control/heart"]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 35.0
+offset_right = 77.0
+offset_bottom = 75.0
+
+[node name="items" type="NinePatchRect" parent="UI/Control"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = -45.0
+offset_right = 43.0
+offset_bottom = -4.99999
+scale = Vector2(0.801827, 0.783533)
+metadata/_edit_group_ = true
+
+[node name="bombs" type="TextureRect" parent="UI/Control/items"]
+modulate = Color(0.497474, 0.497474, 0.497474, 1)
+layout_mode = 0
+offset_left = 14.0
+offset_top = 142.0
+offset_right = 74.0
+offset_bottom = 205.0
+texture = SubResource("AtlasTexture_ktti3")
+
+[node name="coins" type="TextureRect" parent="UI/Control/items"]
+modulate = Color(0.498039, 0.498039, 0.498039, 1)
+layout_mode = 0
+offset_left = 21.0
+offset_top = 233.0
+offset_right = 78.0
+offset_bottom = 269.0
+texture = ExtResource("41_3x5jj")
+
+[node name="bomb_num" type="Label" parent="UI/Control/items"]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 164.0
+offset_right = 129.0
+offset_bottom = 187.0
+text = "1"
+
+[node name="coin_num" type="Label" parent="UI/Control/items"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 238.0
+offset_right = 130.0
+offset_bottom = 261.0
+text = "0"
+
+[node name="start_panel" type="Panel" parent="UI/Control"]
+visible = false
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="TextureRect" type="TextureRect" parent="UI/Control/start_panel"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = SubResource("AtlasTexture_7dvkv")
+
+[node name="Label" type="Label" parent="UI/Control/start_panel"]
+layout_mode = 0
+offset_left = 122.0
+offset_top = 49.0
+offset_right = 1204.0
+offset_bottom = 186.0
+scale = Vector2(0.880117, 1.22807)
+theme_override_colors/font_color = Color(0.592452, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 10
+theme_override_constants/shadow_offset_y = 7
+theme_override_constants/shadow_outline_size = 20
+theme_override_font_sizes/font_size = 100
+text = "Beneath the Dungeon "
+
+[node name="overlay" type="TextureRect" parent="UI/Control/start_panel"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("44_lkded")
+
+[node name="shadow" type="Sprite2D" parent="UI/Control/start_panel"]
+position = Vector2(576, 324)
+scale = Vector2(4.5, 4.32)
+texture = ExtResource("45_ensge")
+
+[node name="fly_shadow" type="AnimatedSprite2D" parent="UI/Control/start_panel"]
+position = Vector2(135, 250)
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_gwsl1")
+frame_progress = 0.220826
+
+[node name="fly" type="AnimatedSprite2D" parent="UI/Control/start_panel"]
+position = Vector2(108, 246)
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_3x5jj")
+frame = 1
+frame_progress = 0.307673
+
+[node name="start_button" type="Button" parent="UI/Control/start_panel"]
+process_mode = 3
+layout_mode = 0
+offset_left = 446.0
+offset_top = 140.0
+offset_right = 753.0
+offset_bottom = 504.0
+rotation = 0.0977783
+flat = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="UI/Control/start_panel/start_button"]
+position = Vector2(139.518, 203.351)
+rotation = -0.0977782
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_h1mc3")
+frame_progress = 0.475381
+
+[node name="fly_shadow2" type="AnimatedSprite2D" parent="UI/Control/start_panel"]
+position = Vector2(1062, 575)
+rotation = 0.715115
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_gwsl1")
+frame_progress = 0.453304
+
+[node name="fly2" type="AnimatedSprite2D" parent="UI/Control/start_panel"]
+position = Vector2(1035, 571)
+rotation = 0.715115
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_3x5jj")
+frame = 1
+frame_progress = 0.307673
+
+[node name="end_panel" type="Panel" parent="UI/Control"]
+visible = false
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="TextureRect2" type="TextureRect" parent="UI/Control/end_panel"]
+modulate = Color(0.889594, 0.763295, 0.744877, 1)
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = SubResource("AtlasTexture_6rmj2")
+
+[node name="TextureRect" type="TextureRect" parent="UI/Control/end_panel"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = SubResource("AtlasTexture_vsj0x")
+
+[node name="overlay" type="TextureRect" parent="UI/Control/end_panel"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+rotation = -0.00125349
+texture = ExtResource("44_lkded")
+
+[node name="Label" type="Label" parent="UI/Control/end_panel"]
+layout_mode = 0
+offset_left = 415.0
+offset_top = 119.0
+offset_right = 979.0
+offset_bottom = 232.0
+rotation = -0.0755815
+scale = Vector2(0.789085, 0.798266)
+theme_override_colors/font_color = Color(0.737255, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/shadow_outline_size = 4
+theme_override_font_sizes/font_size = 40
+text = "You lost in this 
+dungeon..."
+
+[node name="shadow" type="Sprite2D" parent="UI/Control/end_panel"]
+position = Vector2(576, 324)
+scale = Vector2(4.5, 4.32)
+texture = ExtResource("45_ensge")
+
+[node name="end_button" type="Button" parent="UI/Control/end_panel"]
+layout_mode = 0
+offset_left = 420.0
+offset_top = 237.0
+offset_right = 551.0
+offset_bottom = 277.0
+scale = Vector2(2.40688, 2.09912)
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_qsv74")
+flat = true
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="UI/Control/end_panel/end_button"]
+layout_mode = 0
+offset_left = 0.83095
+offset_top = -6.66945
+offset_right = 131.831
+offset_bottom = 33.3306
+rotation = 0.0805862
+texture = SubResource("AtlasTexture_h1mc3")
+
+[connection signal="body_entered" from="Map1/room1/upperarea1" to="Map1" method="_on_upperarea_1_body_entered"]
+[connection signal="body_entered" from="Map1/room1/leftarea1" to="Map1" method="_on_leftarea_1_body_entered"]
+[connection signal="body_entered" from="Map1/room1/rightarea1" to="Map1" method="_on_rightarea_1_body_entered"]
+[connection signal="body_entered" from="Map1/room2/lowerarea2" to="Map1" method="_on_lowerarea_2_body_entered"]
+[connection signal="body_entered" from="Map1/room3/tile_area3" to="Map1" method="_on_tile_area_3_body_entered"]
+[connection signal="body_entered" from="Map1/room3/leftarea3" to="Map1" method="_on_leftarea_3_body_entered"]
+[connection signal="body_entered" from="Map1/room3/rightarea3" to="Map1" method="_on_rightarea_3_body_entered"]
+[connection signal="body_entered" from="Map1/room3/lowerarea3" to="Map1" method="_on_lowerarea_3_body_entered"]
+[connection signal="body_entered" from="Map1/room4/leftarea4" to="Map1" method="_on_leftarea_4_body_entered"]
+[connection signal="body_entered" from="Map1/room5/tile_area5" to="Map1" method="_on_tile_area_5_body_entered"]
+[connection signal="body_entered" from="Map1/room5/rightarea5" to="Map1" method="_on_rightarea_5_body_entered"]
+[connection signal="body_entered" from="Map1/room6/tile_area6" to="Map1" method="_on_tile_area_6_body_entered"]
+[connection signal="body_entered" from="Map1/room6/upperarea6" to="Map1" method="_on_upperarea_6_body_entered"]
+[connection signal="body_entered" from="Map1/room6/lowerarea6" to="Map1" method="_on_lowerarea_6_body_entered"]
+[connection signal="body_entered" from="Map1/room7/tile_area7" to="Map1" method="_on_tile_area_7_body_entered"]
+[connection signal="body_entered" from="Map1/room7/upperarea7" to="Map1" method="_on_upperarea_7_body_entered"]
+[connection signal="animation_finished" from="player/whole_body" to="player" method="_on_whole_body_animation_finished"]
+[connection signal="pressed" from="UI/Control/end_panel/end_button" to="." method="_on_end_button_pressed"]

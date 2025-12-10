@@ -1,0 +1,75 @@
+[gd_scene load_steps=10 format=3 uid="uid://baevlspafgtpn"]
+
+[ext_resource type="Texture2D" uid="uid://w6ynorehgl4i" path="res://assets/Repentance_super_special_rocks.webp" id="1_8qix3"]
+[ext_resource type="Script" uid="uid://odvien2vlytf" path="res://scripts/gravel.gd" id="1_oa4pf"]
+[ext_resource type="Texture2D" uid="uid://c7dqljcwxbxum" path="res://assets/Rocks.webp" id="2_4f2ii"]
+
+[sub_resource type="Animation" id="Animation_4f2ii"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_oa4pf"]
+resource_name = "spawn"
+length = 0.45
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.366667, 0.42, 0.45),
+"transitions": PackedFloat32Array(0.225313, 3.03143, 0.466516, 3.13834, 1),
+"update": 0,
+"values": [Vector2(0, -20), Vector2(0, -25), Vector2(0, 0), Vector2(0, -10), Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7geu5"]
+_data = {
+&"RESET": SubResource("Animation_4f2ii"),
+&"spawn": SubResource("Animation_oa4pf")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7geu5"]
+atlas = ExtResource("2_4f2ii")
+region = Rect2(66, 8, 4, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4f2ii"]
+atlas = ExtResource("2_4f2ii")
+region = Rect2(56, 26, 4, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4liop"]
+atlas = ExtResource("1_8qix3")
+region = Rect2(2, 4, 8, 6)
+
+[node name="gravel" type="Node2D"]
+texture_filter = 1
+scale = Vector2(4, 4)
+script = ExtResource("1_oa4pf")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_7geu5")
+}
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(-1.984, 2.429)
+texture = SubResource("AtlasTexture_7geu5")
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+position = Vector2(1.999, 2.429)
+texture = SubResource("AtlasTexture_4f2ii")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("AtlasTexture_4liop")

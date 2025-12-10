@@ -1,0 +1,251 @@
+[gd_scene load_steps=25 format=3 uid="uid://dgpj4px85581u"]
+
+[ext_resource type="Script" uid="uid://ctchmuv16yjvn" path="res://scripts/tear.gd" id="1_w3po0"]
+[ext_resource type="Texture2D" uid="uid://dfca5e5ihi3p6" path="res://assets/bulletatlas.png" id="1_yi1qv"]
+[ext_resource type="Texture2D" uid="uid://dej2vo84jf13u" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Miscellaneous - Item Glow Effects.png" id="3_68clx"]
+
+[sub_resource type="Animation" id="Animation_av261"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 20)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.313726)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 0.5)]
+}
+
+[sub_resource type="Animation" id="Animation_68clx"]
+resource_name = "shadow"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(14.324, 1),
+"update": 0,
+"values": [Vector2(0, 45), Vector2(0, 20)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.313726), Color(1, 1, 1, 0.545098)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 0.5), Vector2(0.6, 0.3)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0gt6t"]
+_data = {
+&"RESET": SubResource("Animation_av261"),
+&"shadow": SubResource("Animation_68clx")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4shgo"]
+atlas = ExtResource("3_68clx")
+region = Rect2(138, 4, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w3po0"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(530, 276, 27, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_68clx"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(594, 276, 27, 21)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_av261"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(658, 270, 27, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0gt6t"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(719, 264, 33, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2y1w5"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(522, 321, 44, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23436"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(579, 321, 57, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hmm1m"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(642, 317, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hvnrm"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(706, 315, 64, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_op60n"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(514, 375, 63, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8u0qv"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(578, 379, 63, 63)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_trlec"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(641, 380, 63, 59)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mfagu"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(705, 386, 62, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5wq1q"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(518, 452, 54, 43)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vkpbx"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(585, 454, 54, 43)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bnf77"]
+atlas = ExtResource("1_yi1qv")
+region = Rect2(650, 454, 54, 43)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4shgo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w3po0")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w3po0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_68clx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_av261")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0gt6t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2y1w5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_23436")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hmm1m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hvnrm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_op60n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8u0qv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_trlec")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mfagu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5wq1q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vkpbx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bnf77")
+}],
+"loop": false,
+"name": &"explode",
+"speed": 25.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_153tj"]
+radius = 15.0
+
+[node name="tear" type="RigidBody2D"]
+texture_filter = 1
+collision_layer = 2
+collision_mask = 12
+gravity_scale = 0.0
+lock_rotation = true
+contact_monitor = true
+max_contacts_reported = 1
+script = ExtResource("1_w3po0")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_0gt6t")
+}
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.313726)
+position = Vector2(0, 20)
+scale = Vector2(1, 0.5)
+texture = SubResource("AtlasTexture_4shgo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_4shgo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_153tj")
+
+[node name="shoot" type="AudioStreamPlayer" parent="."]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]

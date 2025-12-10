@@ -1,0 +1,33 @@
+[gd_scene load_steps=8 format=3 uid="uid://ddi34hirfjve8"]
+
+[ext_resource type="Texture2D" uid="uid://laejjidcqqmw" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Miscellaneous - Poop.png" id="1_634gh"]
+[ext_resource type="Script" uid="uid://dp4h18mix053x" path="res://scripts/poop.gd" id="1_pkbnx"]
+[ext_resource type="PackedScene" uid="uid://cjy5m826p5iom" path="res://scenes/items/penny.tscn" id="2_n1ud2"]
+[ext_resource type="PackedScene" uid="uid://58vxseg0aber" path="res://scenes/items/nickel.tscn" id="3_ur7v1"]
+[ext_resource type="PackedScene" uid="uid://bmccmby1xgssl" path="res://scenes/items/dime.tscn" id="4_jeko0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pkbnx"]
+atlas = ExtResource("1_634gh")
+region = Rect2(4, 4, 158, 30)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pkbnx"]
+height = 44.0
+
+[node name="poop" type="StaticBody2D"]
+texture_filter = 1
+collision_layer = 7
+collision_mask = 7
+script = ExtResource("1_pkbnx")
+penny = ExtResource("2_n1ud2")
+nickel = ExtResource("3_ur7v1")
+dime = ExtResource("4_jeko0")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2.5, 2.5)
+texture = SubResource("AtlasTexture_pkbnx")
+hframes = 5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -17)
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_pkbnx")

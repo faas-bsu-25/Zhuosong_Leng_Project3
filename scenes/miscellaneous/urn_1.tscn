@@ -1,0 +1,31 @@
+[gd_scene load_steps=8 format=3 uid="uid://clj6f8n1ljcp8"]
+
+[ext_resource type="Script" uid="uid://cw13npofrhjic" path="res://scripts/urn.gd" id="1_s5avu"]
+[ext_resource type="PackedScene" uid="uid://cjy5m826p5iom" path="res://scenes/items/penny.tscn" id="2_goaci"]
+[ext_resource type="Texture2D" uid="uid://dfwsopp7l0bf2" path="res://assets/Urns.webp" id="2_uikg7"]
+[ext_resource type="PackedScene" uid="uid://58vxseg0aber" path="res://scenes/items/nickel.tscn" id="3_t700k"]
+[ext_resource type="PackedScene" uid="uid://bmccmby1xgssl" path="res://scenes/items/dime.tscn" id="4_26n02"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmcso"]
+atlas = ExtResource("2_uikg7")
+region = Rect2(1, 2, 28, 28)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_qprrp"]
+radius = 13.0
+height = 56.0
+
+[node name="urn1" type="StaticBody2D"]
+texture_filter = 1
+script = ExtResource("1_s5avu")
+penny = ExtResource("2_goaci")
+nickel = ExtResource("3_t700k")
+dime = ExtResource("4_26n02")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2.5, 2.5)
+texture = SubResource("AtlasTexture_lmcso")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -16)
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_qprrp")

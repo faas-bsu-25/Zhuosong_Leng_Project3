@@ -1,0 +1,105 @@
+[gd_scene load_steps=10 format=3 uid="uid://fmpid4osjuc0"]
+
+[ext_resource type="Script" uid="uid://b1g75bbhbtai0" path="res://scripts/item_bomb.gd" id="1_d5y5n"]
+[ext_resource type="Texture2D" uid="uid://dej2vo84jf13u" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Miscellaneous - Item Glow Effects.png" id="1_xvwct"]
+[ext_resource type="Texture2D" uid="uid://cfvenv655pr8q" path="res://assets/Bomba.png" id="2_d5y5n"]
+[ext_resource type="AudioStream" uid="uid://b4uy8yw0os1bq" path="res://sounds/plop.mp3" id="4_yhovi"]
+
+[sub_resource type="Animation" id="Animation_sl34m"]
+resource_name = "spawn"
+length = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05),
+"transitions": PackedFloat32Array(0.307787, 1),
+"update": 0,
+"values": [Vector2(2.47, 2.47), Vector2(15, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_xvwct"]
+resource_name = "spawn"
+length = 0.7
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0666667, 0.1, 0.3, 0.433333, 0.566667, 0.633333),
+"transitions": PackedFloat32Array(0.0980735, 1, 1, 1.62451, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -10), Vector2(0, -85), Vector2(0, -90), Vector2(0, -80), Vector2(0, 0), Vector2(0, 5), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.3, 0.433333, 0.566667, 0.633333),
+"transitions": PackedFloat32Array(1.41421, 1, 0.870551, 0.148651, 1, 1),
+"update": 0,
+"values": [Vector2(0.2, 3), Vector2(3.5, 1.5), Vector2(2.47, 2.47), Vector2(0.2, 3), Vector2(3.211, 1.729), Vector2(2.47, 2.47)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_w3o41"]
+_data = {
+&"pick": SubResource("Animation_sl34m"),
+&"spawn": SubResource("Animation_xvwct")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x2nma"]
+atlas = ExtResource("1_xvwct")
+region = Rect2(138, 4, 62, 62)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ktg35"]
+radius = 56.0089
+
+[node name="single_bomb" type="Area2D" groups=["single_bomb"]]
+texture_filter = 1
+scale = Vector2(0.4, 0.4)
+script = ExtResource("1_d5y5n")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_w3o41")
+}
+
+[node name="shadow" type="Sprite2D" parent="."]
+position = Vector2(12, 73)
+scale = Vector2(2.9, 1.45)
+texture = SubResource("AtlasTexture_x2nma")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -10)
+scale = Vector2(0.2, 3)
+texture = ExtResource("2_d5y5n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(11, 14)
+shape = SubResource("CircleShape2D_ktg35")
+
+[node name="pick" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_yhovi")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

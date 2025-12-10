@@ -1,0 +1,34 @@
+[gd_scene load_steps=9 format=3 uid="uid://dvfbcrr63d6px"]
+
+[ext_resource type="Script" uid="uid://c142gydbbhy38" path="res://scripts/rock.gd" id="1_5yrgr"]
+[ext_resource type="Texture2D" uid="uid://c7dqljcwxbxum" path="res://assets/Rocks.webp" id="1_yitr1"]
+[ext_resource type="PackedScene" uid="uid://baevlspafgtpn" path="res://scenes/miscellaneous/gravel.tscn" id="2_nkco8"]
+[ext_resource type="PackedScene" uid="uid://cjy5m826p5iom" path="res://scenes/items/penny.tscn" id="7_jjd7r"]
+[ext_resource type="PackedScene" uid="uid://58vxseg0aber" path="res://scenes/items/nickel.tscn" id="8_s5uqg"]
+[ext_resource type="PackedScene" uid="uid://bmccmby1xgssl" path="res://scenes/items/dime.tscn" id="9_s5uqg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5yrgr"]
+atlas = ExtResource("1_yitr1")
+region = Rect2(3, 3, 25, 27)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_nkco8"]
+height = 56.0
+
+[node name="rock1" type="StaticBody2D"]
+texture_filter = 1
+collision_layer = 5
+script = ExtResource("1_5yrgr")
+penny = ExtResource("7_jjd7r")
+nickel = ExtResource("8_s5uqg")
+dime = ExtResource("9_s5uqg")
+gravel = ExtResource("2_nkco8")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2.5, 2.5)
+texture = SubResource("AtlasTexture_5yrgr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -21.5)
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_nkco8")

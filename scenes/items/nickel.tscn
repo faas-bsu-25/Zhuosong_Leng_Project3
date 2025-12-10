@@ -1,0 +1,202 @@
+[gd_scene load_steps=15 format=3 uid="uid://58vxseg0aber"]
+
+[ext_resource type="Script" uid="uid://b7f54l70nrukx" path="res://scripts/coin.gd" id="1_r8byy"]
+[ext_resource type="Texture2D" uid="uid://dwy50lpih5wws" path="res://assets/Penny.webp" id="2_by06w"]
+[ext_resource type="Texture2D" uid="uid://bhhala3hs5t7j" path="res://assets/shining.webp" id="3_v2kfj"]
+[ext_resource type="Texture2D" uid="uid://dej2vo84jf13u" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Miscellaneous - Item Glow Effects.png" id="4_by06w"]
+[ext_resource type="AudioStream" uid="uid://dcdk8sg0orueo" path="res://sounds/nickeldrop.mp3" id="5_sca26"]
+[ext_resource type="AudioStream" uid="uid://ctih4s2eu82te" path="res://sounds/nickelpickup.mp3" id="6_3hlcj"]
+
+[sub_resource type="Animation" id="Animation_exdpy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("shining:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-9, -5)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("shining:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_7ml1o"]
+resource_name = "pick"
+length = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05),
+"transitions": PackedFloat32Array(0.307787, 1),
+"update": 0,
+"values": [Vector2(2.47, 2.47), Vector2(15, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("shining:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_d8028"]
+resource_name = "shining"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("shining:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.025, 0.05, 0.075, 0.1, 0.125, 0.15, 0.175, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-8.655, -4.94), Vector2(-6.2, -4.94), Vector2(-3.72, -4.94), Vector2(-1.25, -4.94), Vector2(1.2, -2.48), Vector2(3.7, -2.48), Vector2(6.23, -2.48), Vector2(8.66, -2.48), Vector2(11.2, -2.48)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("shining:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="Animation" id="Animation_y2ryw"]
+resource_name = "spawn"
+length = 0.7
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0666667, 0.1, 0.3, 0.433333, 0.566667, 0.633333),
+"transitions": PackedFloat32Array(0.0980735, 1, 1, 1.62451, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -10), Vector2(0, -85), Vector2(0, -90), Vector2(0, -80), Vector2(0, 0), Vector2(0, 5), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.3, 0.433333, 0.566667, 0.633333),
+"transitions": PackedFloat32Array(1.41421, 1, 0.870551, 0.148651, 1, 1),
+"update": 0,
+"values": [Vector2(0.2, 3), Vector2(3.5, 1.5), Vector2(2.47, 2.47), Vector2(0.2, 3), Vector2(3.211, 1.729), Vector2(2.47, 2.47)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("shining:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7ml1o"]
+_data = {
+&"RESET": SubResource("Animation_exdpy"),
+&"pick": SubResource("Animation_7ml1o"),
+&"shining": SubResource("Animation_d8028"),
+&"spawn": SubResource("Animation_y2ryw")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_125x6"]
+atlas = ExtResource("3_v2kfj")
+region = Rect2(8, 3, 7, 5)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_id6cw"]
+radius = 5.0
+height = 18.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v2kfj"]
+atlas = ExtResource("4_by06w")
+region = Rect2(138, 4, 62, 62)
+
+[node name="nickel" type="Area2D" groups=["nickel"]]
+texture_filter = 1
+scale = Vector2(0.9, 0.9)
+script = ExtResource("1_r8byy")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_7ml1o")
+}
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -10)
+scale = Vector2(0.2, 3)
+texture = ExtResource("2_by06w")
+
+[node name="shining" type="Sprite2D" parent="."]
+position = Vector2(-9, -5)
+scale = Vector2(2.47, 2.47)
+texture = SubResource("AtlasTexture_125x6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_id6cw")
+
+[node name="shadow" type="Sprite2D" parent="."]
+position = Vector2(0, 9)
+scale = Vector2(1, 0.5)
+texture = SubResource("AtlasTexture_v2kfj")
+
+[node name="drop" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_sca26")
+
+[node name="pick_up" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_3hlcj")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

@@ -1,0 +1,44 @@
+[gd_scene load_steps=10 format=3 uid="uid://rsbv1y4sqi5m"]
+
+[ext_resource type="Texture2D" uid="uid://w6ynorehgl4i" path="res://assets/Repentance_super_special_rocks.webp" id="1_dco6i"]
+[ext_resource type="Script" uid="uid://c142gydbbhy38" path="res://scripts/rock.gd" id="1_hmj1u"]
+[ext_resource type="PackedScene" uid="uid://baevlspafgtpn" path="res://scenes/miscellaneous/gravel.tscn" id="2_04xd7"]
+[ext_resource type="PackedScene" uid="uid://cjy5m826p5iom" path="res://scenes/items/penny.tscn" id="7_ncxpb"]
+[ext_resource type="PackedScene" uid="uid://58vxseg0aber" path="res://scenes/items/nickel.tscn" id="8_xyymo"]
+[ext_resource type="PackedScene" uid="uid://bmccmby1xgssl" path="res://scenes/items/dime.tscn" id="9_8buum"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hmj1u"]
+atlas = ExtResource("1_dco6i")
+region = Rect2(2, 1, 27, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_04xd7"]
+atlas = ExtResource("1_dco6i")
+region = Rect2(14, 19, 5, 5)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_04xd7"]
+radius = 10.5
+height = 60.0
+
+[node name="rock2" type="StaticBody2D"]
+texture_filter = 1
+collision_layer = 5
+script = ExtResource("1_hmj1u")
+penny = ExtResource("7_ncxpb")
+nickel = ExtResource("8_xyymo")
+dime = ExtResource("9_8buum")
+gravel = ExtResource("2_04xd7")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2.5, 2.5)
+texture = SubResource("AtlasTexture_hmj1u")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(18, 10)
+scale = Vector2(2.5, 2.5)
+texture = SubResource("AtlasTexture_04xd7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -21.5)
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_04xd7")

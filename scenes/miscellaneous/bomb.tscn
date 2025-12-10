@@ -1,0 +1,182 @@
+[gd_scene load_steps=10 format=3 uid="uid://b6tidtismihmi"]
+
+[ext_resource type="Texture2D" uid="uid://cfvenv655pr8q" path="res://assets/Bomba.png" id="1_4kkau"]
+[ext_resource type="Script" uid="uid://b4sn23fwvf2gy" path="res://scripts/bomb.gd" id="1_vpdcx"]
+[ext_resource type="Texture2D" uid="uid://odleqe2q638a" path="res://assets/explosion-c.png" id="3_j15uc"]
+[ext_resource type="AudioStream" uid="uid://blgg40fnr3euh" path="res://sounds/boss1_explosions1.mp3" id="4_3io4f"]
+
+[sub_resource type="Animation" id="Animation_84slv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Area2D/bomb_sprite:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Area2D/bomb_sprite:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.9, 0.9)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Area2D/explode_sprite:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Area2D/CollisionShape2D:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Area2D/CollisionShape2D:disabled")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_j15uc"]
+resource_name = "bomb_placed"
+length = 1.9
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Area2D/bomb_sprite:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45, 0.6, 0.75, 0.9, 1, 1.1, 1.2, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.725, 1.75, 1.775, 1.8, 1.825, 1.85, 1.875, 1.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(0.994711, 0, 0.122585, 1), Color(1, 1, 1, 1), Color(0.996078, 0, 0.121569, 1), Color(1, 1, 1, 1), Color(0.996078, 0, 0.121569, 1), Color(1, 1, 1, 1), Color(0.996078, 0, 0.121569, 1), Color(1, 1, 1, 1), Color(0.996078, 0, 0.121569, 1), Color(1, 1, 1, 1), Color(0.996078, 0, 0.121569, 1), Color(1, 1, 1, 1), Color(0.996078, 0, 0.121569, 1), Color(1, 1, 1, 1), Color(0.996078, 0, 0.121569, 1), Color(1, 1, 1, 1), Color(0.996078, 0, 0.121569, 1), Color(1, 1, 1, 1), Color(0.996078, 0, 0.121569, 1), Color(1, 1, 1, 1), Color(0.996078, 0, 0.121569, 1), Color(1, 1, 1, 1), Color(0.996078, 0, 0.121569, 1), Color(1, 1, 1, 1), Color(0.996078, 0, 0.121569, 1), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Area2D/bomb_sprite:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.45, 0.75, 1, 1.2, 1.35, 1.45, 1.55, 1.65, 1.725, 1.775, 1.825, 1.875, 1.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0.9, 0.9), Vector2(1, 0.8), Vector2(0.8, 1), Vector2(1, 0.8), Vector2(0.8, 1), Vector2(1, 0.8), Vector2(0.8, 1), Vector2(1, 0.8), Vector2(0.8, 1), Vector2(1, 0.8), Vector2(0.8, 1), Vector2(1, 0.8), Vector2(0.8, 1), Vector2(1, 0.8), Vector2(0.9, 0.9)]
+}
+
+[sub_resource type="Animation" id="Animation_nxi8k"]
+resource_name = "explode"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Area2D/explode_sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0333333, 0.0666667, 0.133333, 0.2, 0.266667, 0.3, 0.4, 0.433333, 0.466667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Area2D/CollisionShape2D:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(5, 5)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Area2D/CollisionShape2D:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_nxi8k"]
+_data = {
+&"RESET": SubResource("Animation_84slv"),
+&"bomb_placed": SubResource("Animation_j15uc"),
+&"explode": SubResource("Animation_nxi8k")
+}
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1hf1o"]
+radius = 24.0
+
+[node name="bomb" type="Node2D"]
+texture_filter = 1
+script = ExtResource("1_vpdcx")
+metadata/_edit_group_ = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_nxi8k")
+}
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 2
+collision_mask = 15
+
+[node name="bomb_sprite" type="Sprite2D" parent="Area2D"]
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("1_4kkau")
+
+[node name="explode_sprite" type="Sprite2D" parent="Area2D"]
+position = Vector2(0, -12)
+scale = Vector2(5, 5)
+texture = ExtResource("3_j15uc")
+hframes = 10
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(4, 4)
+shape = SubResource("CircleShape2D_1hf1o")
+
+[node name="explosion" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_3io4f")
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_rigid_body_2d_body_entered"]

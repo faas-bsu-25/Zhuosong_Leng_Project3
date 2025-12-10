@@ -1,0 +1,273 @@
+[gd_scene load_steps=12 format=3 uid="uid://6bnj2e0cs4gs"]
+
+[ext_resource type="Texture2D" uid="uid://l3r3sl8x6as3" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Rooms - Doors.png" id="1_c5fty"]
+[ext_resource type="Texture2D" uid="uid://b0qkyrh25e6eg" path="res://assets/PC _ Computer - The Binding of Isaac_ Rebirth - Rooms - Basement.png" id="2_3wcto"]
+
+[sub_resource type="Animation" id="Animation_mye3x"]
+resource_name = "door_abled"
+length = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node2D/left_board:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-7, 2.429), Vector2(-7.7, 6.429), Vector2(-6.5, -1.571), Vector2(-7, 2.429), Vector2(-17.8, 2.429)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Node2D/right_board:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(7.5, 2.429), Vector2(8.2, 6.429), Vector2(7, -1.571), Vector2(7.5, 2.429), Vector2(18.4, 2.429)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Node2D/left_board:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Node2D/right_board:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Node2D/doorframe:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -3.2), Vector2(0, 0.8), Vector2(0, -7.2), Vector2(0, -3.2)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Node2D/doorframe:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Node2D/light:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.16),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="Animation" id="Animation_wtjks"]
+resource_name = "door_disabled"
+length = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node2D/left_board:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-17.8, 2.429), Vector2(-18.8, 6.429), Vector2(-16, -1.571), Vector2(-17.8, 2.429), Vector2(-7, 2.429)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Node2D/left_board:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Node2D/right_board:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(18.4, 2.429), Vector2(19.4, 6.429), Vector2(16.6, -1.571), Vector2(18.4, 2.429), Vector2(7.5, 2.429)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Node2D/right_board:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Node2D/doorframe:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -3.2), Vector2(0, 0.8), Vector2(0, -7.2), Vector2(0, -3.2)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Node2D/doorframe:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Node2D/door_open:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 0.8), Vector2(0.9, 1.2), Vector2(1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Node2D/door_open:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.075, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0.166, 2.429), Vector2(0.166, 6.429), Vector2(0.166, -1.571), Vector2(0.166, 2.429)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Node2D/light:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.18),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_kvuuv"]
+_data = {
+&"door_abled": SubResource("Animation_mye3x"),
+&"door_disabled": SubResource("Animation_wtjks")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s6twi"]
+atlas = ExtResource("1_c5fty")
+region = Rect2(611, 274, 25, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2evs"]
+atlas = ExtResource("1_c5fty")
+region = Rect2(545, 322, 15, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lk2uw"]
+atlas = ExtResource("1_c5fty")
+region = Rect2(623, 322, 16, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wcd7x"]
+atlas = ExtResource("2_3wcto")
+region = Rect2(216, 20, 18, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlcdo"]
+atlas = ExtResource("1_c5fty")
+region = Rect2(529, 261, 61, 39)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3wcto"]
+atlas = ExtResource("1_c5fty")
+region = Rect2(593, 412, 61, 38)
+
+[node name="boss_door" type="Node2D"]
+texture_filter = 1
+scale = Vector2(2.47, 2.47)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_kvuuv")
+}
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="door_open" type="Sprite2D" parent="Node2D"]
+position = Vector2(0.166, 2.429)
+texture = SubResource("AtlasTexture_s6twi")
+
+[node name="left_board" type="Sprite2D" parent="Node2D"]
+position = Vector2(-17.8, 2.429)
+texture = SubResource("AtlasTexture_d2evs")
+
+[node name="right_board" type="Sprite2D" parent="Node2D"]
+position = Vector2(18.4, 2.429)
+texture = SubResource("AtlasTexture_lk2uw")
+
+[node name="left_wall" type="Sprite2D" parent="Node2D"]
+position = Vector2(-24, 0)
+texture = SubResource("AtlasTexture_wcd7x")
+
+[node name="right_wall" type="Sprite2D" parent="Node2D"]
+position = Vector2(24, 0)
+texture = SubResource("AtlasTexture_wcd7x")
+
+[node name="doorframe" type="Sprite2D" parent="Node2D"]
+position = Vector2(0, -3.2)
+texture = SubResource("AtlasTexture_mlcdo")
+
+[node name="light" type="Sprite2D" parent="Node2D"]
+position = Vector2(0, 35.2227)
+texture = SubResource("AtlasTexture_3wcto")

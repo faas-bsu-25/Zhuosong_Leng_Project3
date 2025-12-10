@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://i2iumpr7yawm"]
+
+[ext_resource type="Texture2D" uid="uid://61i8vkodtevr" path="res://assets/Item_altar.webp" id="1_ws2u1"]
+
+[node name="item_altar" type="Node2D"]
+texture_filter = 1
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2.47, 2.47)
+texture = ExtResource("1_ws2u1")
